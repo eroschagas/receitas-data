@@ -1,0 +1,39 @@
+{
+  "slug": "brownie-de-chocolate",
+  "title": "Brownie de chocolate",
+  "description": "Casquinha delicada por fora e chocolate intenso por dentro. Um brownie feito em uma tigela para acompanhar o café.",
+  "category": "Sobremesas",
+  "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1000&q=85",
+  "imageAlt": "Pedaços de brownie de chocolate com casquinha na superfície",
+  "prepMinutes": 15,
+  "cookMinutes": 25,
+  "servings": 9,
+  "difficulty": "Fácil",
+  "ingredients": [
+    "150 g de chocolate meio amargo",
+    "100 g de manteiga",
+    "3/4 de xícara de açúcar",
+    "2 ovos",
+    "1/2 xícara de farinha de trigo",
+    "2 colheres de sopa de cacau em pó",
+    "1 pitada de sal"
+  ],
+  "steps": [
+    {
+      "title": "Derreta o chocolate",
+      "text": "Preaqueça o forno a 180 °C e forre uma forma de 20 cm com papel-manteiga. Derreta o chocolate com a manteiga em banho-maria e deixe amornar."
+    },
+    {
+      "title": "Misture a massa",
+      "text": "Junte o açúcar e os ovos ao chocolate e misture bem. Acrescente farinha, cacau e sal e mexa delicadamente até não restar farinha seca."
+    },
+    {
+      "title": "Asse e espere esfriar",
+      "text": "Coloque na forma e asse por cerca de 25 minutos. As bordas devem estar firmes e o centro ainda úmido, mas sem massa líquida. Deixe esfriar antes de cortar."
+    }
+  ],
+  "tips": [
+    "Espere esfriar completamente para conseguir cortes mais definidos."
+  ],
+  "tags": ["chocolate", "brownie", "doce", "café"]
+}
