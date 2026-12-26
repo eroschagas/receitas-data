@@ -1,36 +1,42 @@
 # Dados do À Mesa
 
-Este repositório guarda receitas como arquivos JSON independentes. Não contém o site nem requer banco de dados ou API de inteligência artificial.
+Receitas em JSON para o site Next.js À Mesa. Os dados são lidos exclusivamente deste repositório durante a renderização no servidor.
 
 ## Estrutura
 
 ```text
 index.json
 recipe.schema.json
-recipes/
-  sobremesas/
-    brownie-de-chocolate.json
+RECIPE_GUIDE.md
+recipes/<categoria>/<slug>.json
+images/<slug>/<slug>-square.webp
+images/<slug>/<slug>-standard.webp
+images/<slug>/<slug>-wide.webp
 ```
 
-`index.json` é o catálogo de arquivos publicados. O site lê esse índice e busca cada receita no servidor. Adicionar um arquivo sem atualizar o índice não o publica no site.
+O repositório contém seis receitas iniciais de demonstração. As fotos atuais são ilustrativas e precisam ser revisadas antes da indexação pública. Autoria, datas, avaliações, nutrientes e fotos correspondentes ao prato nunca devem ser inventados.
 
-## Receita de demonstração
+## Cadastrar uma receita com foto
 
-O brownie é um mock para validar a integração. Não foi testado em cozinha; a foto é ilustrativa e deve ser substituída ou revisada antes de publicar conteúdo definitivo. Não representa avaliação ou recomendação de um usuário real.
+Leia [o guia completo de receitas e fotos](RECIPE_GUIDE.md). O contrato está em [recipe.schema.json](recipe.schema.json).
 
-## Como cadastrar
+1. Organize ingredientes, etapas, tempos e rendimento a partir da receita enviada.
+2. Prepare três recortes reais da foto fornecida: 1:1, 4:3 e 16:9. O utilitário `photo:prepare` está no projeto do site e corrige orientação, recorta e comprime sem ampliar artificialmente nem gerar partes do prato.
+3. Revise visualmente os recortes e publique os arquivos em `images/<slug>/`. Confirme que as URLs são públicas e retornam as fotos.
+4. Preencha `images.square`, `images.standard` e `images.wide`, cada um com `url`, `width` e `height` reais; escreva `imageAlt` descritivo. O campo legado `image` continua aceito nas receitas existentes.
+5. Crie o JSON em `recipes/<categoria>/<slug>.json` e acrescente seu caminho relativo em `index.json`, na mesma alteração. Nenhuma receita deve apontar para fotos ainda não publicadas.
+6. Informe autoria, fonte, datas e culinária somente quando conhecidas. Se houver descanso ou refrigeração, inclua esse tempo em `restMinutes`.
 
-1. Crie um JSON em `recipes/<categoria>/<slug>.json`, seguindo `recipe.schema.json` e o exemplo existente.
-2. Adicione o caminho relativo a `index.json`. Use apenas caminhos sem espaços ou acentos e termine com `.json`.
-3. Confira se o `slug` é único, se os tempos e as quantidades fazem sentido e se a imagem corresponde ao prato.
-4. Salve a receita e o índice juntos para evitar referências a arquivos ausentes.
+Os alvos do projeto são 1200×1200, 1200×900 e 1600×900; não são dimensões obrigatórias do Google. O mínimo recomendado por ele é 50.000 pixels por imagem (largura × altura). Não declare dimensões fictícias para simular recortes.
 
-O schema é gerado a partir do contrato TypeScript/Zod do site. A validação efetiva é executada no servidor; o GitHub não valida automaticamente os arquivos apenas por conter esse schema. Caso o contrato do site mude, atualize também esse arquivo.
+Categorias: `Almoço e jantar`, `Café da manhã`, `Sobremesas` e `Lanches`. O slug deve ser único. Use nomes de arquivo sem espaços ou acentos.
 
-Categorias aceitas: `Almoço e jantar`, `Café da manhã`, `Sobremesas` e `Lanches`. O nome da pasta é organizacional e não precisa ser igual ao valor de `category`. Não invente autoria, datas, notas ou informações nutricionais. Quantidades que não estiverem disponíveis na fonte devem ser identificadas como estimativas no conteúdo.
+O JSON Schema é gerado do contrato Zod do site. As verificações adicionais de proporção, área, datas e tempo total são executadas pelo Zod; não são todas representáveis no schema JSON. Só a presença deste arquivo não cria validação automática no GitHub.
 
-## Consumo no Next.js
+## Consumo e publicação
 
-No projeto do site, configure `RECIPES_JSON_URL` com a URL Raw real deste `index.json`, obtida pelo botão Raw do GitHub. O repositório precisa ser público para essa integração sem credenciais. Não coloque tokens em JSON nem no navegador.
+O site usa `https://raw.githubusercontent.com/eroschagas/receitas-data/main/index.json`. O repositório precisa ser público para a leitura sem credenciais. Nunca coloque tokens nos JSONs.
 
-O Next.js busca os dados no servidor e entrega HTML pronto. Nenhum deploy do site é necessário quando apenas as receitas deste repositório separado mudam. O site não mantém cache dessas requisições, mas o GitHub Raw pode levar alguns minutos para refletir atualizações por seu próprio cache. A leitura usa uma requisição para o índice e uma por receita; esta estratégia é destinada a um catálogo pequeno.
+Mudanças nas receitas deste repositório não exigem deploy do site. O cache do GitHub Raw pode levar alguns minutos para refletir alterações. O site faz uma leitura do índice e uma por receita, sem fallback local.
+
+O GPT precisa de ferramentas de acesso aos arquivos e de escrita no GitHub para converter e publicar fotos. Anexar uma foto não a torna automaticamente pública. Antes de qualquer commit, solicite autorização explícita para aquele commit específico.

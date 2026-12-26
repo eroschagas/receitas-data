@@ -20,18 +20,99 @@
     },
     "image": {
       "type": "string",
-      "format": "uri"
+      "pattern": "^https:\\/\\/"
+    },
+    "images": {
+      "type": "object",
+      "properties": {
+        "square": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "pattern": "^https:\\/\\/"
+            },
+            "width": {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991,
+              "description": "Largura real do arquivo em pixels; não estimar."
+            },
+            "height": {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991,
+              "description": "Altura real do arquivo em pixels; não estimar."
+            }
+          },
+          "required": ["url", "width", "height"]
+        },
+        "standard": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "pattern": "^https:\\/\\/"
+            },
+            "width": {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991,
+              "description": "Largura real do arquivo em pixels; não estimar."
+            },
+            "height": {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991,
+              "description": "Altura real do arquivo em pixels; não estimar."
+            }
+          },
+          "required": ["url", "width", "height"]
+        },
+        "wide": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "pattern": "^https:\\/\\/"
+            },
+            "width": {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991,
+              "description": "Largura real do arquivo em pixels; não estimar."
+            },
+            "height": {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991,
+              "description": "Altura real do arquivo em pixels; não estimar."
+            }
+          },
+          "required": ["url", "width", "height"]
+        }
+      },
+      "required": ["square", "standard", "wide"],
+      "description": "Três recortes reais da foto enviada: square 1:1, standard 4:3 e wide 16:9. Cada imagem deve ter ao menos 50.000 pixels e URL pública distinta. Não inventar URLs ou dimensões."
     },
     "imageAlt": {
       "type": "string",
-      "minLength": 5
+      "minLength": 5,
+      "description": "Descrição objetiva da foto do prato pronto; sem excesso de palavras-chave."
     },
     "prepMinutes": {
       "type": "integer",
-      "exclusiveMinimum": 0,
+      "minimum": 0,
       "maximum": 9007199254740991
     },
     "cookMinutes": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "restMinutes": {
+      "default": 0,
+      "description": "Tempo adicional de descanso, refrigeração ou espera, incluído no total.",
       "type": "integer",
       "minimum": 0,
       "maximum": 9007199254740991
@@ -40,6 +121,15 @@
       "type": "integer",
       "exclusiveMinimum": 0,
       "maximum": 9007199254740991
+    },
+    "yieldText": {
+      "type": "string",
+      "minLength": 2
+    },
+    "cuisine": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Culinária, somente quando conhecida e aplicável."
     },
     "difficulty": {
       "type": "string",
@@ -86,18 +176,57 @@
       }
     },
     "author": {
-      "type": "string",
-      "minLength": 2
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 2
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": ["Person", "Organization"]
+            },
+            "name": {
+              "type": "string",
+              "minLength": 2
+            },
+            "url": {
+              "type": "string",
+              "pattern": "^https:\\/\\/"
+            }
+          },
+          "required": ["type", "name"]
+        }
+      ],
+      "description": "Autoria real da redação da receita; não confundir com a fonte original nem inventar."
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 2
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https:\\/\\/"
+        }
+      },
+      "required": ["name", "url"]
     },
     "datePublished": {
       "type": "string",
       "format": "date",
-      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$",
+      "description": "Data real da publicação, YYYY-MM-DD; não preencher automaticamente com a data atual."
     },
     "dateModified": {
       "type": "string",
       "format": "date",
-      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$",
+      "description": "Data real de alteração do conteúdo, igual ou posterior à publicação."
     }
   },
   "required": [
@@ -105,7 +234,6 @@
     "title",
     "description",
     "category",
-    "image",
     "imageAlt",
     "prepMinutes",
     "cookMinutes",
@@ -113,5 +241,13 @@
     "difficulty",
     "ingredients",
     "steps"
+  ],
+  "anyOf": [
+    {
+      "required": ["images"]
+    },
+    {
+      "required": ["image"]
+    }
   ]
 }
