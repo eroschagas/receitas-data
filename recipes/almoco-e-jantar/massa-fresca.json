@@ -1,0 +1,75 @@
+{
+  "slug": "massa-fresca",
+  "title": "Massa fresca caseira",
+  "description": "Massa fresca à base de farinha de trigo e ovos, preparada no processador. Pode ser utilizada para macarrão, lasanha ou massas recheadas, como ravioli e agnolotti.",
+  "category": "Almoço e jantar",
+  "images": {
+    "square": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/massa-fresca/massa-fresca-square.webp",
+      "width": 1200,
+      "height": 1200
+    },
+    "standard": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/massa-fresca/massa-fresca-standard.webp",
+      "width": 1200,
+      "height": 900
+    },
+    "wide": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/massa-fresca/massa-fresca-wide.webp",
+      "width": 1536,
+      "height": 864
+    }
+  },
+  "imageAlt": "Porções de macarrão fresco cortado em fios sobre uma bancada enfarinhada.",
+  "prepMinutes": 20,
+  "cookMinutes": 0,
+  "restMinutes": 30,
+  "servings": 4,
+  "difficulty": "Fácil",
+  "ingredients": [
+    "400 g de farinha de trigo",
+    "4 ovos inteiros",
+    "1 gema de ovo",
+    "1 pitada de sal"
+  ],
+  "steps": [
+    {
+      "title": "Misture os ingredientes",
+      "text": "Coloque todos os ingredientes no processador."
+    },
+    {
+      "title": "Processe a massa",
+      "text": "Processe até que a massa comece a aglutinar."
+    },
+    {
+      "title": "Embale a massa",
+      "text": "Junte a massa e envolva em plástico-filme."
+    },
+    {
+      "title": "Deixe descansar",
+      "text": "Deixe a massa descansar na geladeira por 30 minutos."
+    },
+    {
+      "title": "Divida a massa",
+      "text": "Divida a massa em quatro partes."
+    },
+    {
+      "title": "Abra a massa",
+      "text": "Abra cada parte até atingir a espessura desejada."
+    },
+    {
+      "title": "Modele a massa",
+      "text": "Corte no formato de macarrão desejado ou utilize as folhas inteiras para lasanha ou preparação de massas recheadas."
+    }
+  ],
+  "tips": [
+    "O tempo de preparo e o rendimento são estimados. O tempo de cozimento não está incluído, pois esta receita é da massa crua."
+  ],
+  "tags": [
+    "Massas",
+    "Massa fresca",
+    "Macarrão",
+    "Lasanha",
+    "Massa recheada"
+  ]
+}
