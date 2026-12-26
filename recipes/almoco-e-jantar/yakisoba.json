@@ -1,0 +1,97 @@
+{
+  "slug": "yakisoba",
+  "title": "Yakisoba",
+  "description": "Macarrão salteado com proteína à escolha, brócolis, acelga, cenoura e couve-flor, envolvido em um molho encorpado de shoyu, tarê e óleo de gergelim.",
+  "category": "Almoço e jantar",
+  "images": {
+    "square": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/yakisoba/yakisoba-square.webp",
+      "width": 709,
+      "height": 709
+    },
+    "standard": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/yakisoba/yakisoba-standard.webp",
+      "width": 708,
+      "height": 531
+    },
+    "wide": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/yakisoba/yakisoba-wide.webp",
+      "width": 704,
+      "height": 396
+    }
+  },
+  "imageAlt": "Yakisoba com legumes e pedaços de carne em uma tigela com borda alaranjada e hashis.",
+  "prepMinutes": 25,
+  "cookMinutes": 20,
+  "restMinutes": 0,
+  "servings": 4,
+  "difficulty": "Média",
+  "ingredients": [
+    "200 g de carne bovina, frango, porco ou camarão",
+    "10 ml de shoyu (para a proteína)",
+    "5 g de amido de milho (para a proteína)",
+    "10 g de alho e gengibre ralados (no total)",
+    "100 g de brócolis",
+    "100 g de acelga",
+    "100 g de cenoura",
+    "100 g de couve-flor",
+    "1/2 cebola",
+    "100 g de cogumelos (opcional)",
+    "Cebolinha ou nirá a gosto",
+    "300 g de macarrão para yakisoba",
+    "15 ml de óleo vegetal",
+    "80 ml de caldo de frango ou água (molho)",
+    "70 ml de shoyu (molho)",
+    "20 ml de molho tarê",
+    "10 ml de óleo de gergelim",
+    "15 g de amido de milho (molho)",
+    "Suco de limão a gosto"
+  ],
+  "steps": [
+    {
+      "title": "Prepare a proteína",
+      "text": "Corte a carne bovina, o frango ou o porco em tiras ou, se utilizar camarões, limpe-os. Misture a proteína com 10 ml de shoyu, 5 g de amido de milho e o alho e gengibre ralados. Reserve enquanto prepara os outros ingredientes."
+    },
+    {
+      "title": "Prepare os legumes",
+      "text": "Corte os brócolis e a couve-flor em pequenos floretes. Corte a acelga em tiras e a cenoura em julienne. Fatie a cebola e os cogumelos. Pique a cebolinha ou corte o nirá em pequenos pedaços. Cozinhe previamente a couve-flor em água fervente até ficar levemente macia, para que, após salteada, tenha textura semelhante à dos demais legumes. Escorra e seque bem os vegetais."
+    },
+    {
+      "title": "Prepare o molho",
+      "text": "Misture o caldo de frango ou água, 70 ml de shoyu, o tarê, o óleo de gergelim, 15 g de amido de milho e o suco de limão. Mexa até dissolver o amido e reserve."
+    },
+    {
+      "title": "Salteie a proteína",
+      "text": "Aqueça bem uma wok ou frigideira grande. Doure a proteína em fogo alto e deixe atingir o ponto desejado, respeitando o cozimento seguro da proteína escolhida. Retire da panela e reserve."
+    },
+    {
+      "title": "Salteie os legumes",
+      "text": "Na mesma wok, salteie os legumes em fogo alto, começando pelos mais firmes e acrescentando os mais delicados depois. Preserve a crocância e retire da panela."
+    },
+    {
+      "title": "Prepare o macarrão",
+      "text": "Cozinhe o macarrão até ficar al dente e escorra bem. Aqueça a wok com o óleo vegetal e frite a massa separadamente."
+    },
+    {
+      "title": "Finalize o yakisoba",
+      "text": "Retorne a proteína e os legumes à wok. Mexa novamente o molho para redistribuir o amido e despeje sobre os ingredientes. Misture até o molho engrossar e envolver uniformemente o macarrão, a proteína e os legumes. Finalize com cebolinha ou nirá, misture rapidamente e sirva imediatamente."
+    }
+  ],
+  "tips": [
+    "Mantenha a wok bem quente e os ingredientes secos para evitar excesso de água.",
+    "Prepare a proteína, os legumes e o macarrão separadamente. Adicione o molho somente na finalização.",
+    "O molho deve envolver o macarrão sem acumular líquido no fundo da panela.",
+    "Os tempos de preparo e cozimento são estimados."
+  ],
+  "tags": [
+    "Yakisoba",
+    "Massas",
+    "Macarrão",
+    "Legumes",
+    "Proteína"
+  ],
+  "source": {
+    "name": "Chef João Vieira — Yakisoba Técnico (receita adaptada)",
+    "url": "https://www.instagram.com/reel/DdUoa8tuohF/"
+  }
+}
