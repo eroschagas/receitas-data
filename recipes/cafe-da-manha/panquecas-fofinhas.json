@@ -1,0 +1,38 @@
+{
+  "slug": "panquecas-fofinhas",
+  "title": "Panquecas fofinhas de manhã",
+  "description": "Uma pilha de panquecas macias, com ingredientes simples e massa pronta em minutos. Para começar o dia sem pressa.",
+  "category": "Café da manhã",
+  "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=1000&q=85",
+  "imageAlt": "Pilha de panquecas douradas servidas com frutas",
+  "prepMinutes": 10,
+  "cookMinutes": 15,
+  "servings": 4,
+  "difficulty": "Fácil",
+  "ingredients": [
+    "1 xícara de farinha de trigo",
+    "1 colher de sopa de açúcar",
+    "1 colher de chá de fermento químico",
+    "1 pitada de sal",
+    "1 ovo",
+    "3/4 de xícara de leite",
+    "1 colher de sopa de manteiga derretida",
+    "Manteiga para untar"
+  ],
+  "steps": [
+    {
+      "title": "Misture os ingredientes secos",
+      "text": "Em uma tigela, misture a farinha, o açúcar, o fermento e o sal."
+    },
+    {
+      "title": "Prepare a massa",
+      "text": "Bata levemente o ovo com o leite e a manteiga. Junte aos secos e misture apenas até incorporar, sem bater demais."
+    },
+    {
+      "title": "Doure as panquecas",
+      "text": "Aqueça uma frigideira em fogo médio-baixo e unte com manteiga. Coloque pequenas porções de massa. Quando surgirem bolhas e as bordas firmarem, vire e doure o outro lado."
+    }
+  ],
+  "tips": ["Sirva com frutas frescas, mel ou a cobertura de sua preferência."],
+  "tags": ["panqueca", "café da manhã", "massa"]
+}

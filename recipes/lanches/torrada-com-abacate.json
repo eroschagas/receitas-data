@@ -1,0 +1,35 @@
+{
+  "slug": "torrada-com-abacate",
+  "title": "Torrada com abacate e limão",
+  "description": "Pão crocante, abacate cremoso e um toque de limão. Uma combinação rápida para o café da manhã ou um lanche leve.",
+  "category": "Lanches",
+  "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=1000&q=85",
+  "imageAlt": "Torradas de pão servidas com abacate e acompanhamentos",
+  "prepMinutes": 10,
+  "cookMinutes": 5,
+  "servings": 2,
+  "difficulty": "Fácil",
+  "ingredients": [
+    "2 fatias de pão de fermentação natural",
+    "1 abacate pequeno maduro",
+    "Suco de 1/2 limão",
+    "1 colher de chá de azeite",
+    "Sal e pimenta-do-reino a gosto"
+  ],
+  "steps": [
+    {
+      "title": "Torre o pão",
+      "text": "Doure as fatias de pão em uma frigideira ou torradeira até ficarem crocantes."
+    },
+    {
+      "title": "Prepare o abacate",
+      "text": "Amasse a polpa do abacate com um garfo e misture com o limão, o azeite, o sal e a pimenta."
+    },
+    {
+      "title": "Monte e sirva",
+      "text": "Distribua o abacate sobre as torradas e sirva imediatamente para preservar a crocância."
+    }
+  ],
+  "tips": ["Se quiser, acrescente tomates picados na hora de servir."],
+  "tags": ["abacate", "torrada", "lanche", "vegetariano"]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "macarrao-ao-molho-de-tomate",
+  "title": "Macarrão com molho de tomate",
+  "description": "Tomates, alho e manjericão viram um molho caseiro cheio de sabor. Um clássico simples para qualquer dia da semana.",
+  "category": "Almoço e jantar",
+  "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1000&q=85",
+  "imageAlt": "Massa servida em um prato com tomates e folhas frescas",
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "servings": 4,
+  "difficulty": "Fácil",
+  "ingredients": [
+    "400 g de macarrão",
+    "800 g de tomate pelado",
+    "3 dentes de alho picados",
+    "2 colheres de sopa de azeite",
+    "1 punhado de folhas de manjericão",
+    "Sal e pimenta-do-reino a gosto"
+  ],
+  "steps": [
+    {
+      "title": "Comece pelo molho",
+      "text": "Aqueça o azeite em uma panela e refogue o alho por cerca de 1 minuto. Acrescente os tomates, amassando com uma colher, e tempere com sal e pimenta."
+    },
+    {
+      "title": "Cozinhe com calma",
+      "text": "Deixe o molho cozinhar em fogo baixo por cerca de 20 minutos, mexendo de vez em quando. Acrescente o manjericão no final."
+    },
+    {
+      "title": "Junte a massa",
+      "text": "Cozinhe o macarrão em água salgada pelo tempo indicado na embalagem. Reserve uma xícara da água, escorra e misture ao molho. Use um pouco da água reservada para ajustar a consistência."
+    }
+  ],
+  "tips": ["Finalize com mais manjericão fresco na hora de servir."],
+  "tags": ["macarrão", "tomate", "massa", "vegetariano"]
+}
