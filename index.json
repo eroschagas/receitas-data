@@ -1,12 +1,6 @@
 {
   "version": 1,
   "recipes": [
-    "recipes/almoco-e-jantar/frango-assado-com-batatas.json",
-    "recipes/cafe-da-manha/panquecas-fofinhas.json",
-    "recipes/almoco-e-jantar/macarrao-ao-molho-de-tomate.json",
-    "recipes/sobremesas/brownie-de-chocolate.json",
-    "recipes/lanches/torrada-com-abacate.json",
-    "recipes/almoco-e-jantar/salada-fresca-do-dia.json",
     "recipes/almoco-e-jantar/massa-fresca.json",
     "recipes/almoco-e-jantar/yakisoba.json"
   ]

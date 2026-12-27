@@ -14,7 +14,7 @@ images/<slug>/<slug>-standard.webp
 images/<slug>/<slug>-wide.webp
 ```
 
-O repositório contém seis receitas iniciais de demonstração. As fotos atuais são ilustrativas e precisam ser revisadas antes da indexação pública. Autoria, datas, avaliações, nutrientes e fotos correspondentes ao prato nunca devem ser inventados.
+O catálogo contém somente as receitas cadastradas pelo usuário: massa fresca e yakisoba. As receitas de demonstração foram removidas. Autoria, datas, avaliações, nutrientes e fotos correspondentes ao prato nunca devem ser inventados.
 
 ## Cadastrar uma receita com foto
 
