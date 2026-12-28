@@ -27,17 +27,63 @@
   "servings": 80,
   "difficulty": "Fácil",
   "ingredients": [
-    "3 kg de pepino japonês",
-    "1 kg de cebola",
-    "1 pimentão verde",
-    "1 pimentão vermelho",
-    "1 pimentão amarelo",
-    "10 g de açafrão",
-    "500 g de açúcar",
-    "150 g de sal",
-    "600 ml de vinagre",
-    "Água suficiente para cobrir os pepinos e as cebolas",
-    "Cubos de gelo quanto baste"
+    {
+      "name": "pepino japonês",
+      "quantity": 3,
+      "unit": "kg"
+    },
+    {
+      "name": "cebola",
+      "quantity": 1,
+      "unit": "kg"
+    },
+    {
+      "name": "pimentão verde",
+      "quantity": 1,
+      "unit": null
+    },
+    {
+      "name": "pimentão vermelho",
+      "quantity": 1,
+      "unit": null
+    },
+    {
+      "name": "pimentão amarelo",
+      "quantity": 1,
+      "unit": null
+    },
+    {
+      "name": "açafrão",
+      "quantity": 10,
+      "unit": "g"
+    },
+    {
+      "name": "açúcar",
+      "quantity": 500,
+      "unit": "g"
+    },
+    {
+      "name": "sal",
+      "quantity": 150,
+      "unit": "g"
+    },
+    {
+      "name": "vinagre",
+      "quantity": 600,
+      "unit": "ml"
+    },
+    {
+      "name": "Água",
+      "quantity": null,
+      "unit": null,
+      "note": "suficiente para cobrir os pepinos e as cebolas"
+    },
+    {
+      "name": "Cubos de gelo",
+      "quantity": null,
+      "unit": null,
+      "note": "quanto baste"
+    }
   ],
   "steps": [
     {

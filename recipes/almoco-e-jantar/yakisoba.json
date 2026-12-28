@@ -27,25 +27,110 @@
   "servings": 4,
   "difficulty": "Média",
   "ingredients": [
-    "200 g de carne bovina, frango, porco ou camarão",
-    "10 ml de shoyu (para a proteína)",
-    "5 g de amido de milho (para a proteína)",
-    "10 g de alho e gengibre ralados (no total)",
-    "100 g de brócolis",
-    "100 g de acelga",
-    "100 g de cenoura",
-    "100 g de couve-flor",
-    "1/2 cebola",
-    "100 g de cogumelos (opcional)",
-    "Cebolinha ou nirá a gosto",
-    "300 g de macarrão para yakisoba",
-    "15 ml de óleo vegetal",
-    "80 ml de caldo de frango ou água (molho)",
-    "70 ml de shoyu (molho)",
-    "20 ml de molho tarê",
-    "10 ml de óleo de gergelim",
-    "15 g de amido de milho (molho)",
-    "Suco de limão a gosto"
+    {
+      "name": "carne bovina, frango, porco ou camarão",
+      "quantity": 200,
+      "unit": "g"
+    },
+    {
+      "name": "shoyu",
+      "quantity": 10,
+      "unit": "ml",
+      "note": "para a proteína"
+    },
+    {
+      "name": "amido de milho",
+      "quantity": 5,
+      "unit": "g",
+      "note": "para a proteína"
+    },
+    {
+      "name": "alho e gengibre ralados",
+      "quantity": 10,
+      "unit": "g",
+      "note": "no total"
+    },
+    {
+      "name": "brócolis",
+      "quantity": 100,
+      "unit": "g"
+    },
+    {
+      "name": "acelga",
+      "quantity": 100,
+      "unit": "g"
+    },
+    {
+      "name": "cenoura",
+      "quantity": 100,
+      "unit": "g"
+    },
+    {
+      "name": "couve-flor",
+      "quantity": 100,
+      "unit": "g"
+    },
+    {
+      "name": "cebola",
+      "quantity": 0.5,
+      "unit": null
+    },
+    {
+      "name": "cogumelos",
+      "quantity": 100,
+      "unit": "g",
+      "note": "opcional"
+    },
+    {
+      "name": "Cebolinha ou nirá",
+      "quantity": null,
+      "unit": null,
+      "note": "a gosto"
+    },
+    {
+      "name": "macarrão para yakisoba",
+      "quantity": 300,
+      "unit": "g"
+    },
+    {
+      "name": "óleo vegetal",
+      "quantity": 15,
+      "unit": "ml"
+    },
+    {
+      "name": "caldo de frango ou água",
+      "quantity": 80,
+      "unit": "ml",
+      "note": "molho"
+    },
+    {
+      "name": "shoyu",
+      "quantity": 70,
+      "unit": "ml",
+      "note": "molho"
+    },
+    {
+      "name": "molho tarê",
+      "quantity": 20,
+      "unit": "ml"
+    },
+    {
+      "name": "óleo de gergelim",
+      "quantity": 10,
+      "unit": "ml"
+    },
+    {
+      "name": "amido de milho",
+      "quantity": 15,
+      "unit": "g",
+      "note": "molho"
+    },
+    {
+      "name": "Suco de limão",
+      "quantity": null,
+      "unit": null,
+      "note": "a gosto"
+    }
   ],
   "steps": [
     {

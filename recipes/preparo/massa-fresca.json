@@ -27,10 +27,26 @@
   "servings": 4,
   "difficulty": "Fácil",
   "ingredients": [
-    "400 g de farinha de trigo",
-    "4 ovos inteiros",
-    "1 gema de ovo",
-    "1 pitada de sal"
+    {
+      "name": "farinha de trigo",
+      "quantity": 400,
+      "unit": "g"
+    },
+    {
+      "name": "ovos inteiros",
+      "quantity": 4,
+      "unit": null
+    },
+    {
+      "name": "gema de ovo",
+      "quantity": 1,
+      "unit": null
+    },
+    {
+      "name": "sal",
+      "quantity": 1,
+      "unit": "pitada"
+    }
   ],
   "steps": [
     {

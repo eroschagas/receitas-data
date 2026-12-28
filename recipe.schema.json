@@ -16,7 +16,7 @@
     },
     "category": {
       "type": "string",
-      "enum": ["Almoço e jantar", "Café da manhã", "Doces", "Lanches", "Preparo"]
+      "enum": ["Almoço e jantar", "Doces", "Lanches", "Bebidas", "Preparo"]
     },
     "image": {
       "type": "string",
@@ -139,8 +139,56 @@
       "minItems": 1,
       "type": "array",
       "items": {
-        "type": "string",
-        "minLength": 2
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 2
+              },
+              "quantity": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "description": "Quantidade numérica original; null para a gosto, quanto baste ou até cobrir. Não estimar."
+              },
+              "unit": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "description": "Unidade, como g, kg ou ml; null para itens contados pelo nome, como ovos."
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1
+              },
+              "recipeSlug": {
+                "description": "Slug de outra receita já cadastrada, quando o ingrediente for um preparo dela.",
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              }
+            },
+            "required": ["name", "quantity", "unit"]
+          },
+          {
+            "type": "string",
+            "minLength": 2,
+            "description": "Formato legado: exibido sem ajuste de quantidade."
+          }
+        ]
       }
     },
     "steps": {
