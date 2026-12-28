@@ -1,8 +1,8 @@
 {
   "version": 1,
   "recipes": [
-    "recipes/almoco-e-jantar/massa-fresca.json",
+    "recipes/preparo/massa-fresca.json",
     "recipes/almoco-e-jantar/yakisoba.json",
-    "recipes/lanches/relish-de-pepino.json"
+    "recipes/preparo/relish-de-pepino.json"
   ]
 }

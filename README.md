@@ -14,7 +14,7 @@ images/<slug>/<slug>-standard.webp
 images/<slug>/<slug>-wide.webp
 ```
 
-O catálogo contém somente as receitas cadastradas pelo usuário: massa fresca e yakisoba. As receitas de demonstração foram removidas. Autoria, datas, avaliações, nutrientes e fotos correspondentes ao prato nunca devem ser inventados.
+O catálogo contém somente as receitas cadastradas pelo usuário: massa fresca, yakisoba e relish de pepino. As receitas de demonstração foram removidas. Autoria, datas, avaliações, nutrientes e fotos correspondentes ao prato nunca devem ser inventados.
 
 ## Cadastrar uma receita com foto
 
@@ -29,7 +29,7 @@ Leia [o guia completo de receitas e fotos](RECIPE_GUIDE.md). O contrato está em
 
 Os alvos do projeto são 1200×1200, 1200×900 e 1600×900; não são dimensões obrigatórias do Google. O mínimo recomendado por ele é 50.000 pixels por imagem (largura × altura). Não declare dimensões fictícias para simular recortes.
 
-Categorias: `Almoço e jantar`, `Café da manhã`, `Sobremesas` e `Lanches`. O slug deve ser único. Use nomes de arquivo sem espaços ou acentos.
+Categorias: `Almoço e jantar`, `Café da manhã`, `Doces`, `Lanches` e `Preparo`. Use `Preparo` para bases e preparos básicos, como massa fresca e relish de pepino, na pasta `recipes/preparo/`. O slug deve ser único. Use nomes de arquivo sem espaços ou acentos.
 
 O JSON Schema é gerado do contrato Zod do site. As verificações adicionais de proporção, área, datas e tempo total são executadas pelo Zod; não são todas representáveis no schema JSON. Só a presença deste arquivo não cria validação automática no GitHub.
 

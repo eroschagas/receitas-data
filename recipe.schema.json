@@ -16,7 +16,7 @@
     },
     "category": {
       "type": "string",
-      "enum": ["Almoço e jantar", "Café da manhã", "Sobremesas", "Lanches"]
+      "enum": ["Almoço e jantar", "Café da manhã", "Doces", "Lanches", "Preparo"]
     },
     "image": {
       "type": "string",
