@@ -1,0 +1,80 @@
+{
+  "slug": "relish-de-pepino",
+  "title": "Relish de Pepino",
+  "description": "Conserva agridoce de pepino japonês em rodelas finas, cebola e pimentões coloridos, temperada com açafrão, açúcar e vinagre. Ideal para acompanhar sanduíches e hambúrgueres.",
+  "category": "Lanches",
+  "images": {
+    "square": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/relish-de-pepino/relish-de-pepino-square.webp",
+      "width": 1200,
+      "height": 1200
+    },
+    "standard": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/relish-de-pepino/relish-de-pepino-standard.webp",
+      "width": 1200,
+      "height": 900
+    },
+    "wide": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/relish-de-pepino/relish-de-pepino-wide.webp",
+      "width": 1312,
+      "height": 738
+    }
+  },
+  "imageAlt": "Relish de pepino em rodelas finas com pimentões em um pote de vidro.",
+  "prepMinutes": 30,
+  "cookMinutes": 10,
+  "restMinutes": 720,
+  "servings": 80,
+  "difficulty": "Fácil",
+  "ingredients": [
+    "3 kg de pepino japonês",
+    "1 kg de cebola",
+    "1 pimentão verde",
+    "1 pimentão vermelho",
+    "1 pimentão amarelo",
+    "10 g de açafrão",
+    "500 g de açúcar",
+    "150 g de sal",
+    "600 ml de vinagre",
+    "Água suficiente para cobrir os pepinos e as cebolas",
+    "Cubos de gelo quanto baste"
+  ],
+  "steps": [
+    {
+      "title": "Prepare as cebolas",
+      "text": "Descasque as cebolas e processe até obter pedaços pequenos."
+    },
+    {
+      "title": "Fatie os pepinos",
+      "text": "Higienize os pepinos, remova as pontas e corte-os em rodelas finas."
+    },
+    {
+      "title": "Deixe os vegetais de molho",
+      "text": "Coloque os pepinos e as cebolas em uma panela ou recipiente grande. Cubra com água, adicione o sal e misture bem. Acrescente cubos de gelo, tampe e deixe descansar por 12 horas na geladeira."
+    },
+    {
+      "title": "Escorra e prepare os pimentões",
+      "text": "Escorra toda a água dos pepinos e das cebolas. Higienize os pimentões, retire as sementes e os talos e processe-os até obter pedaços pequenos."
+    },
+    {
+      "title": "Cozinhe o relish",
+      "text": "Adicione os pimentões, o açúcar, o açafrão e o vinagre à panela com os pepinos e as cebolas escorridos. Leve ao fogo e, após levantar fervura, cozinhe por 10 minutos, mexendo de vez em quando."
+    },
+    {
+      "title": "Envase o relish",
+      "text": "Distribua o relish ainda quente em potes de vidro limpos e próprios para alimentos. Resfrie rapidamente e mantenha sob refrigeração."
+    }
+  ],
+  "tips": [
+    "Esta receita não tem um processo de conservação em temperatura ambiente validado. Mantenha o relish refrigerado; o envase a quente não garante conservação segura fora da geladeira.",
+    "O tempo de preparo e o rendimento em porções são estimados. O tempo de cozimento corresponde aos 10 minutos após a fervura."
+  ],
+  "tags": [
+    "Relish",
+    "Pepino",
+    "Conserva",
+    "Agridoce",
+    "Acompanhamentos",
+    "Sanduíches"
+  ]
+}
