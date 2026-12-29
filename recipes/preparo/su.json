@@ -32,8 +32,8 @@
     {
       "id": 1,
       "name": "vinagre de arroz",
-      "quantity": 1,
-      "unit": "l"
+      "quantity": 500,
+      "unit": "ml"
     },
     {
       "id": 2,
