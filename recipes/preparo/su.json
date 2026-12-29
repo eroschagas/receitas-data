@@ -1,0 +1,80 @@
+{
+  "slug": "su",
+  "title": "Su (tempero japonês para arroz de sushi)",
+  "description": "Tempero japonês à base de vinagre de arroz, açúcar e sal, utilizado para temperar o arroz de sushi.",
+  "category": "Preparo",
+  "images": {
+    "square": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/su/su-square.webp",
+      "width": 1152,
+      "height": 1152
+    },
+    "standard": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/su/su-standard.webp",
+      "width": 1152,
+      "height": 864
+    },
+    "wide": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/su/su-wide.webp",
+      "width": 1152,
+      "height": 648
+    }
+  },
+  "imageAlt": "Tempero japonês à base de vinagre de arroz em um recipiente de vidro.",
+  "prepMinutes": 3,
+  "cookMinutes": 2,
+  "restMinutes": 0,
+  "servings": 1,
+  "yieldText": "1 receita",
+  "difficulty": "Fácil",
+  "cuisine": "Japonesa",
+  "ingredients": [
+    {
+      "id": 1,
+      "name": "vinagre de arroz",
+      "quantity": 1,
+      "unit": "l"
+    },
+    {
+      "id": 2,
+      "name": "açúcar",
+      "quantity": 375,
+      "unit": "g"
+    },
+    {
+      "id": 3,
+      "name": "sal",
+      "quantity": 50,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Misture os ingredientes",
+      "text": "Em um recipiente próprio para micro-ondas, adicione {{quantity:1}} de vinagre de arroz, {{quantity:2}} de açúcar e {{quantity:3}} de sal. Misture bem."
+    },
+    {
+      "title": "Aqueça no micro-ondas",
+      "text": "Aqueça a mistura no micro-ondas por 1 minuto e 30 segundos."
+    },
+    {
+      "title": "Dissolva os ingredientes",
+      "text": "Mexa bem até dissolver completamente o açúcar e o sal."
+    },
+    {
+      "title": "Deixe esfriar",
+      "text": "Deixe esfriar antes de utilizar."
+    }
+  ],
+  "tips": [
+    "O aquecimento serve apenas para facilitar a dissolução dos ingredientes. Não é necessário ferver.",
+    "Armazene em um recipiente limpo, fechado e sob refrigeração.",
+    "O tempo total de 5 minutos é estimado e não inclui o resfriamento."
+  ],
+  "tags": [
+    "Su",
+    "Sushi",
+    "Tempero",
+    "Vinagre de arroz"
+  ]
+}
