@@ -1,0 +1,115 @@
+{
+  "slug": "onigiri",
+  "title": "Onigiri de atum com maionese",
+  "description": "Bolinhos triangulares de arroz japonês temperado, recheados com atum e maionese e envolvidos na base por alga nori.",
+  "category": "Lanches",
+  "images": {
+    "square": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/onigiri/onigiri-square.webp",
+      "width": 1200,
+      "height": 1200
+    },
+    "standard": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/onigiri/onigiri-standard.webp",
+      "width": 1200,
+      "height": 900
+    },
+    "wide": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/onigiri/onigiri-wide.webp",
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "imageAlt": "Onigiris triangulares com furikake e alga nori, embalados individualmente em plástico-filme.",
+  "prepMinutes": 25,
+  "cookMinutes": 0,
+  "restMinutes": 30,
+  "servings": 8,
+  "yieldText": "8 onigiris (aproximadamente)",
+  "difficulty": "Fácil",
+  "cuisine": "Japonesa",
+  "ingredients": [
+    {
+      "id": 1,
+      "name": "shari",
+      "quantity": 500,
+      "unit": "g",
+      "recipeSlug": "shari"
+    },
+    {
+      "id": 2,
+      "name": "alga nori",
+      "quantity": 2,
+      "unit": "folhas"
+    },
+    {
+      "id": 3,
+      "name": "atum em óleo",
+      "quantity": 1,
+      "unit": "lata"
+    },
+    {
+      "id": 4,
+      "name": "maionese",
+      "quantity": 20,
+      "unit": "g"
+    },
+    {
+      "id": 5,
+      "name": "furikake",
+      "quantity": 15,
+      "unit": "g",
+      "note": "opcional"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Corte o nori",
+      "text": "Corte cada folha de nori ao meio e divida cada metade em três tiras iguais. Corte todas as tiras ao meio, obtendo 12 retângulos por folha. Reserve."
+    },
+    {
+      "title": "Escorra o atum",
+      "text": "Escorra o óleo de {{quantity:3}} de atum e reserve-o para untar a forma de onigiri."
+    },
+    {
+      "title": "Prepare o recheio",
+      "text": "Misture o atum com {{quantity:4}} de maionese até obter um recheio homogêneo. Reserve."
+    },
+    {
+      "title": "Tempere o arroz",
+      "text": "Caso utilize furikake, adicione {{quantity:5}} de furikake a {{quantity:1}} de shari e misture bem."
+    },
+    {
+      "title": "Prepare a modelagem",
+      "text": "Se utilizar uma forma de onigiri, unte-a levemente com o óleo reservado do atum. Caso contrário, umedeça as mãos com água para evitar que o arroz grude durante a modelagem."
+    },
+    {
+      "title": "Recheie o onigiri",
+      "text": "Para cada onigiri, utilize metade de uma porção de shari como base, coloque o recheio de atum no centro e cubra com a outra metade da porção."
+    },
+    {
+      "title": "Modele o onigiri",
+      "text": "Modele o onigiri em formato triangular, pressionando delicadamente para firmar o arroz sem esmagar os grãos."
+    },
+    {
+      "title": "Coloque a alga",
+      "text": "Coloque um retângulo de nori na base de cada onigiri."
+    },
+    {
+      "title": "Embrulhe e refrigere",
+      "text": "Embrulhe individualmente em plástico-filme e leve à geladeira para firmar."
+    }
+  ],
+  "tips": [
+    "Evite compactar excessivamente o arroz durante a modelagem.",
+    "Caso prefira o nori crocante, coloque-o somente na hora de consumir.",
+    "O rendimento e os tempos de preparo e refrigeração são estimados e podem variar conforme o tamanho dos onigiris."
+  ],
+  "tags": [
+    "Onigiri",
+    "Arroz japonês",
+    "Atum",
+    "Nori",
+    "Furikake"
+  ]
+}
