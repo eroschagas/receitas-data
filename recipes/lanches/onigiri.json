@@ -24,8 +24,8 @@
   "prepMinutes": 25,
   "cookMinutes": 0,
   "restMinutes": 30,
-  "servings": 8,
-  "yieldText": "8 onigiris (aproximadamente)",
+  "servings": 12,
+  "yieldText": "12 onigiris",
   "difficulty": "Fácil",
   "cuisine": "Japonesa",
   "ingredients": [
@@ -39,8 +39,8 @@
     {
       "id": 2,
       "name": "alga nori",
-      "quantity": 2,
-      "unit": "folhas"
+      "quantity": 1,
+      "unit": "folha"
     },
     {
       "id": 3,
@@ -57,7 +57,7 @@
     {
       "id": 5,
       "name": "furikake",
-      "quantity": 15,
+      "quantity": 10,
       "unit": "g",
       "note": "opcional"
     }
@@ -103,7 +103,7 @@
   "tips": [
     "Evite compactar excessivamente o arroz durante a modelagem.",
     "Caso prefira o nori crocante, coloque-o somente na hora de consumir.",
-    "O rendimento e os tempos de preparo e refrigeração são estimados e podem variar conforme o tamanho dos onigiris."
+    "Os tempos de preparo e refrigeração são estimados."
   ],
   "tags": [
     "Onigiri",
