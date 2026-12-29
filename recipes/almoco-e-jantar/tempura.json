@@ -1,0 +1,174 @@
+{
+  "slug": "tempura",
+  "title": "Tempurá japonês",
+  "description": "Legumes e proteínas envoltos em uma massa leve e gelada de tempurá, fritos até dourar e servidos com molho de shoyu, mel, pimenta e gergelim.",
+  "category": "Almoço e jantar",
+  "images": {
+    "square": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/tempura/tempura-square.webp",
+      "width": 704,
+      "height": 704
+    },
+    "standard": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/tempura/tempura-standard.webp",
+      "width": 708,
+      "height": 531
+    },
+    "wide": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/tempura/tempura-wide.webp",
+      "width": 704,
+      "height": 396
+    }
+  },
+  "imageAlt": "Porções douradas de tempurá de legumes e proteínas em um prato de vidro.",
+  "prepMinutes": 20,
+  "cookMinutes": 20,
+  "restMinutes": 0,
+  "servings": 4,
+  "yieldText": "4 porções (aproximadamente)",
+  "difficulty": "Fácil",
+  "cuisine": "Japonesa",
+  "ingredients": [
+    {
+      "id": 1,
+      "name": "água com gás",
+      "quantity": 240,
+      "unit": "ml",
+      "note": "bem gelada, para a massa"
+    },
+    {
+      "id": 2,
+      "name": "ovo",
+      "quantity": 1,
+      "unit": null
+    },
+    {
+      "id": 3,
+      "name": "farinha de trigo",
+      "quantity": 120,
+      "unit": "g",
+      "note": "para a massa"
+    },
+    {
+      "id": 4,
+      "name": "legumes e proteínas",
+      "quantity": null,
+      "unit": null,
+      "note": "de sua preferência"
+    },
+    {
+      "id": 5,
+      "name": "óleo vegetal",
+      "quantity": null,
+      "unit": null,
+      "note": "para fritura"
+    },
+    {
+      "id": 6,
+      "name": "farinha de trigo adicional",
+      "quantity": null,
+      "unit": null,
+      "note": "se necessário, para empanar"
+    },
+    {
+      "id": 7,
+      "name": "mel",
+      "quantity": 1,
+      "unit": "colher de chá",
+      "note": "para o molho"
+    },
+    {
+      "id": 8,
+      "name": "molho de pimenta",
+      "quantity": 1,
+      "unit": "colher de chá",
+      "note": "para o molho"
+    },
+    {
+      "id": 9,
+      "name": "água",
+      "quantity": 2,
+      "unit": "colheres de sopa",
+      "note": "para o molho"
+    },
+    {
+      "id": 10,
+      "name": "shoyu",
+      "quantity": 4,
+      "unit": "colheres de sopa",
+      "note": "para o molho"
+    },
+    {
+      "id": 11,
+      "name": "gergelim tostado",
+      "quantity": null,
+      "unit": null,
+      "note": "a gosto, para o molho"
+    },
+    {
+      "id": 12,
+      "name": "água e gelo",
+      "quantity": null,
+      "unit": null,
+      "note": "quanto baste, para manter a massa gelada"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Misture a água e o ovo",
+      "text": "Em um recipiente, misture bem {{quantity:1}} de água com gás gelada e {{quantity:2}} ovo."
+    },
+    {
+      "title": "Adicione a farinha",
+      "text": "Acrescente {{quantity:3}} de farinha de trigo e misture levemente com um hashi ou garfo, sem deixar a massa completamente homogênea."
+    },
+    {
+      "title": "Mantenha a massa gelada",
+      "text": "Mantenha o recipiente da massa sobre uma tigela com água e gelo."
+    },
+    {
+      "title": "Prepare os ingredientes",
+      "text": "Prepare os legumes e as proteínas. Brócolis e couve-flor devem ser previamente cozidos no vapor por 2 minutos."
+    },
+    {
+      "title": "Seque os ingredientes",
+      "text": "Seque bem os ingredientes com papel-toalha. Se necessário, passe-os em uma fina camada de farinha de trigo adicional para absorver a umidade."
+    },
+    {
+      "title": "Empane",
+      "text": "Mergulhe os ingredientes na massa gelada."
+    },
+    {
+      "title": "Frite o tempurá",
+      "text": "Frite imediatamente em uma frigideira com aproximadamente 5 cm de profundidade de óleo vegetal, até dourar e cozinhar completamente."
+    },
+    {
+      "title": "Escorra",
+      "text": "Retire com uma escumadeira e deixe escorrer sobre papel absorvente."
+    },
+    {
+      "title": "Prepare o molho",
+      "text": "Misture {{quantity:7}} de mel, {{quantity:8}} de molho de pimenta, {{quantity:9}} de água, {{quantity:10}} de shoyu e gergelim tostado a gosto."
+    },
+    {
+      "title": "Sirva",
+      "text": "Sirva o tempurá acompanhado do molho."
+    }
+  ],
+  "tips": [
+    "Mantenha a massa sempre gelada.",
+    "Não misture excessivamente a farinha: pequenos grumos são desejáveis.",
+    "O rendimento e os tempos de preparo e cozimento são estimados. As quantidades de água com gás e farinha de trigo são conversões aproximadas das xícaras da receita original."
+  ],
+  "tags": [
+    "Tempurá",
+    "Legumes",
+    "Fritura",
+    "Molho",
+    "Shoyu"
+  ],
+  "source": {
+    "name": "Chef João Felippe Barbosa (@olhaqloko)",
+    "url": "https://www.instagram.com/reel/DejiltpMWnE/"
+  }
+}
