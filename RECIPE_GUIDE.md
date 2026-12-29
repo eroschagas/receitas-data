@@ -2,6 +2,10 @@
 
 O site consome somente `eroschagas/receitas-data`. O GPT organiza a receita; o JSON guarda o conteúdo e aponta para fotos públicas. Nenhuma receita é carregada de um arquivo local do site.
 
+## Ingredientes com IDs e quantidades nas etapas
+
+Leia [INGREDIENT_GUIDE.md](INGREDIENT_GUIDE.md) antes de escrever a receita. Cada ingrediente deve ter `id` inteiro obrigatório, sequencial a partir de 1, único dentro da própria receita. Toda quantidade de ingrediente citada em `steps[].text` ou `steps[].title` deve usar `{{quantity:ID}}`, sem duplicar a unidade. A referência precisa existir e ter `quantity` numérica; ingredientes `quantity: null` continuam como “a gosto” ou “até cobrir”. Tempos, temperaturas e medidas operacionais continuam literais. Valide os IDs e as referências com o Zod do site antes de publicar.
+
 ## Prioridades editoriais
 
 1. **Essencial para o Recipe do Google:** nome do prato e fotografia do prato pronto, pública, rastreável e correspondente ao conteúdo. O site também exige ingredientes, etapas, descrição, tempos e rendimento para oferecer uma receita utilizável.
@@ -53,7 +57,7 @@ Autoria, datas, culinária e fonte também aparecem na página. Tempos totais in
 
 ## Pedido para reutilizar no GPT
 
-> Organize a receita que enviei conforme o `recipe.schema.json` atualizado do repositório `eroschagas/receitas-data`. Use somente informações fornecidas ou verificáveis; identifique estimativas e não invente autor, datas, culinária, avaliações nem valores nutricionais. Separe tempo de preparo, cozimento e descanso. Use ingredientes com quantidades e unidades e etapas claras, incluindo temperaturas. Use a foto que anexei para produzir três recortes reais 1:1, 4:3 e 16:9, sem distorcer, ampliar artificialmente ou gerar partes do prato. Se houver execução de arquivos disponível, use o conversor `photo:prepare` do projeto; caso contrário, retorne o JSON da receita e explique que as fotos ainda precisam ser convertidas e publicadas, sem inventar URLs ou dimensões. Revise os recortes, publique as fotos em `images/<slug>/` e use as URLs públicas e dimensões reais em `images`. Escreva `imageAlt` descritivo e breve. Prepare a receita em `recipes/<categoria>/<slug>.json` e atualize `index.json`. Antes de criar qualquer commit, peça minha autorização explícita para esse commit específico.
+> Leia `INGREDIENT_GUIDE.md`, use IDs sequenciais nos ingredientes e tokens `{{quantity:ID}}` nas quantidades das etapas. Organize a receita que enviei conforme o `recipe.schema.json` atualizado do repositório `eroschagas/receitas-data`. Use somente informações fornecidas ou verificáveis; identifique estimativas e não invente autor, datas, culinária, avaliações nem valores nutricionais. Separe tempo de preparo, cozimento e descanso. Use ingredientes com quantidades e unidades e etapas claras, incluindo temperaturas. Use a foto que anexei para produzir três recortes reais 1:1, 4:3 e 16:9, sem distorcer, ampliar artificialmente ou gerar partes do prato. Se houver execução de arquivos disponível, use o conversor `photo:prepare` do projeto; caso contrário, retorne o JSON da receita e explique que as fotos ainda precisam ser convertidas e publicadas, sem inventar URLs ou dimensões. Revise os recortes, publique as fotos em `images/<slug>/` e use as URLs públicas e dimensões reais em `images`. Escreva `imageAlt` descritivo e breve. Prepare a receita em `recipes/<categoria>/<slug>.json` e atualize `index.json`. Antes de criar qualquer commit, peça minha autorização explícita para esse commit específico.
 
 O GPT precisa ter acesso à foto original e às ferramentas de conversão/upload naquela conversa. Apenas conhecer o schema não dá acesso aos arquivos nem à gravação no GitHub.
 

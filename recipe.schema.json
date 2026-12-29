@@ -139,57 +139,55 @@
       "minItems": 1,
       "type": "array",
       "items": {
-        "anyOf": [
-          {
-            "type": "object",
-            "properties": {
-              "name": {
-                "type": "string",
-                "minLength": 2
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 9007199254740991,
+            "description": "ID obrigatório, único dentro desta receita. Use 1, 2, 3... na ordem da lista, sem lacunas. Etapas referenciam este ID, nunca a posição ou o nome."
+          },
+          "name": {
+            "type": "string",
+            "minLength": 2
+          },
+          "quantity": {
+            "anyOf": [
+              {
+                "type": "number",
+                "exclusiveMinimum": 0
               },
-              "quantity": {
-                "anyOf": [
-                  {
-                    "type": "number",
-                    "exclusiveMinimum": 0
-                  },
-                  {
-                    "type": "null"
-                  }
-                ],
-                "description": "Quantidade numérica original; null para a gosto, quanto baste ou até cobrir. Não estimar."
-              },
-              "unit": {
-                "anyOf": [
-                  {
-                    "type": "string",
-                    "minLength": 1
-                  },
-                  {
-                    "type": "null"
-                  }
-                ],
-                "description": "Unidade, como g, kg ou ml; null para itens contados pelo nome, como ovos."
-              },
-              "note": {
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Quantidade numérica original; null para a gosto, quanto baste ou até cobrir. Não estimar."
+          },
+          "unit": {
+            "anyOf": [
+              {
                 "type": "string",
                 "minLength": 1
               },
-              "recipeSlug": {
-                "description": "Slug de outra receita já cadastrada, quando o ingrediente for um preparo dela.",
-                "type": "string",
-                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              {
+                "type": "null"
               }
-            },
-            "required": ["name", "quantity", "unit"]
+            ],
+            "description": "Unidade, como g, kg ou ml; null para itens contados pelo nome, como ovos."
           },
-          {
+          "note": {
             "type": "string",
-            "minLength": 2,
-            "description": "Formato legado: exibido sem ajuste de quantidade."
+            "minLength": 1
+          },
+          "recipeSlug": {
+            "description": "Slug de outra receita já cadastrada, quando o ingrediente for um preparo dela.",
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
           }
-        ]
-      }
+        },
+        "required": ["id", "name", "quantity", "unit"]
+      },
+      "description": "Objetos com IDs 1..N obrigatórios e únicos dentro da receita, na ordem da lista. Não usar strings."
     },
     "steps": {
       "minItems": 1,
@@ -206,7 +204,8 @@
             "minLength": 10
           }
         },
-        "required": ["title", "text"]
+        "required": ["title", "text"],
+        "description": "Toda quantidade de ingrediente deve usar {{quantity:ID}}: inclui número e unidade automaticamente. Escreva 'Adicione {{quantity:2}} de shoyu', nunca '10 ml de shoyu'. O ID deve existir na própria receita e ter quantity numérica. Ingredientes quantity null ficam descritos sem token. Tempos, temperaturas e dimensões continuam literais. Não duplicar a unidade após o token."
       }
     },
     "tips": {
@@ -297,5 +296,6 @@
     {
       "required": ["image"]
     }
-  ]
+  ],
+  "$comment": "O Zod do site também valida regras entre campos: ingredients[].id precisa ser exatamente 1..N na ordem da lista; todo {{quantity:ID}} em steps[].title ou steps[].text deve apontar para um ingrediente da mesma receita com quantity não null. O token já inclui número e unidade. Não escrever quantidades fixas de ingredientes nas etapas. Tempos, temperaturas e dimensões continuam literais. Essas referências entre campos não são expressáveis integralmente em JSON Schema padrão; confira INGREDIENT_GUIDE.md e execute a validação Zod antes de publicar."
 }

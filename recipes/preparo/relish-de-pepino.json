@@ -28,57 +28,68 @@
   "difficulty": "Fácil",
   "ingredients": [
     {
+      "id": 1,
       "name": "pepino japonês",
       "quantity": 3,
       "unit": "kg"
     },
     {
+      "id": 2,
       "name": "cebola",
       "quantity": 1,
       "unit": "kg"
     },
     {
+      "id": 3,
       "name": "pimentão verde",
       "quantity": 1,
       "unit": null
     },
     {
+      "id": 4,
       "name": "pimentão vermelho",
       "quantity": 1,
       "unit": null
     },
     {
+      "id": 5,
       "name": "pimentão amarelo",
       "quantity": 1,
       "unit": null
     },
     {
+      "id": 6,
       "name": "açafrão",
       "quantity": 10,
       "unit": "g"
     },
     {
+      "id": 7,
       "name": "açúcar",
       "quantity": 500,
       "unit": "g"
     },
     {
+      "id": 8,
       "name": "sal",
       "quantity": 150,
       "unit": "g"
     },
     {
+      "id": 9,
       "name": "vinagre",
       "quantity": 600,
       "unit": "ml"
     },
     {
+      "id": 10,
       "name": "Água",
       "quantity": null,
       "unit": null,
       "note": "suficiente para cobrir os pepinos e as cebolas"
     },
     {
+      "id": 11,
       "name": "Cubos de gelo",
       "quantity": null,
       "unit": null,
@@ -88,15 +99,15 @@
   "steps": [
     {
       "title": "Prepare as cebolas",
-      "text": "Descasque as cebolas e processe até obter pedaços pequenos."
+      "text": "Descasque {{quantity:2}} de cebola e processe até obter pedaços pequenos."
     },
     {
       "title": "Fatie os pepinos",
-      "text": "Higienize os pepinos, remova as pontas e corte-os em rodelas finas."
+      "text": "Higienize {{quantity:1}} de pepino japonês, remova as pontas e corte-os em rodelas finas."
     },
     {
       "title": "Deixe os vegetais de molho",
-      "text": "Coloque os pepinos e as cebolas em uma panela ou recipiente grande. Cubra com água, adicione o sal e misture bem. Acrescente cubos de gelo, tampe e deixe descansar por 12 horas na geladeira."
+      "text": "Coloque os pepinos e as cebolas em uma panela ou recipiente grande. Cubra com água, adicione {{quantity:8}} de sal e misture bem. Acrescente cubos de gelo, tampe e deixe descansar por 12 horas na geladeira."
     },
     {
       "title": "Escorra e prepare os pimentões",
@@ -104,7 +115,7 @@
     },
     {
       "title": "Cozinhe o relish",
-      "text": "Adicione os pimentões, o açúcar, o açafrão e o vinagre à panela com os pepinos e as cebolas escorridos. Leve ao fogo e, após levantar fervura, cozinhe por 10 minutos, mexendo de vez em quando."
+      "text": "Adicione os pimentões, {{quantity:7}} de açúcar, o açafrão e {{quantity:9}} de vinagre à panela com os pepinos e as cebolas escorridos. Leve ao fogo e, após levantar fervura, cozinhe por 10 minutos, mexendo de vez em quando."
     },
     {
       "title": "Envase o relish",

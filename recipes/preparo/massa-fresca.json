@@ -28,21 +28,25 @@
   "difficulty": "Fácil",
   "ingredients": [
     {
+      "id": 1,
       "name": "farinha de trigo",
       "quantity": 400,
       "unit": "g"
     },
     {
+      "id": 2,
       "name": "ovos inteiros",
       "quantity": 4,
       "unit": null
     },
     {
+      "id": 3,
       "name": "gema de ovo",
       "quantity": 1,
       "unit": null
     },
     {
+      "id": 4,
       "name": "sal",
       "quantity": 1,
       "unit": "pitada"
@@ -51,7 +55,7 @@
   "steps": [
     {
       "title": "Misture os ingredientes",
-      "text": "Coloque todos os ingredientes no processador."
+      "text": "Coloque {{quantity:1}} de farinha de trigo, {{quantity:2}} ovos inteiros, {{quantity:3}} gema de ovo e {{quantity:4}} de sal no processador."
     },
     {
       "title": "Processe a massa",

@@ -28,104 +28,123 @@
   "difficulty": "Média",
   "ingredients": [
     {
+      "id": 1,
       "name": "carne bovina, frango, porco ou camarão",
       "quantity": 200,
       "unit": "g"
     },
     {
+      "id": 2,
       "name": "shoyu",
       "quantity": 10,
       "unit": "ml",
       "note": "para a proteína"
     },
     {
+      "id": 3,
       "name": "amido de milho",
       "quantity": 5,
       "unit": "g",
       "note": "para a proteína"
     },
     {
+      "id": 4,
       "name": "alho e gengibre ralados",
       "quantity": 10,
       "unit": "g",
       "note": "no total"
     },
     {
+      "id": 5,
       "name": "brócolis",
       "quantity": 100,
       "unit": "g"
     },
     {
+      "id": 6,
       "name": "acelga",
       "quantity": 100,
       "unit": "g"
     },
     {
+      "id": 7,
       "name": "cenoura",
       "quantity": 100,
       "unit": "g"
     },
     {
+      "id": 8,
       "name": "couve-flor",
       "quantity": 100,
       "unit": "g"
     },
     {
+      "id": 9,
       "name": "cebola",
       "quantity": 0.5,
       "unit": null
     },
     {
+      "id": 10,
       "name": "cogumelos",
       "quantity": 100,
       "unit": "g",
       "note": "opcional"
     },
     {
+      "id": 11,
       "name": "Cebolinha ou nirá",
       "quantity": null,
       "unit": null,
       "note": "a gosto"
     },
     {
+      "id": 12,
       "name": "macarrão para yakisoba",
       "quantity": 300,
       "unit": "g"
     },
     {
+      "id": 13,
       "name": "óleo vegetal",
       "quantity": 15,
       "unit": "ml"
     },
     {
+      "id": 14,
       "name": "caldo de frango ou água",
       "quantity": 80,
       "unit": "ml",
       "note": "molho"
     },
     {
+      "id": 15,
       "name": "shoyu",
       "quantity": 70,
       "unit": "ml",
       "note": "molho"
     },
     {
+      "id": 16,
       "name": "molho tarê",
       "quantity": 20,
       "unit": "ml"
     },
     {
+      "id": 17,
       "name": "óleo de gergelim",
       "quantity": 10,
       "unit": "ml"
     },
     {
+      "id": 18,
       "name": "amido de milho",
       "quantity": 15,
       "unit": "g",
       "note": "molho"
     },
     {
+      "id": 19,
       "name": "Suco de limão",
       "quantity": null,
       "unit": null,
@@ -135,7 +154,7 @@
   "steps": [
     {
       "title": "Prepare a proteína",
-      "text": "Corte a carne bovina, o frango ou o porco em tiras ou, se utilizar camarões, limpe-os. Misture a proteína com 10 ml de shoyu, 5 g de amido de milho e o alho e gengibre ralados. Reserve enquanto prepara os outros ingredientes."
+      "text": "Corte a carne bovina, o frango ou o porco em tiras ou, se utilizar camarões, limpe-os. Misture a proteína com {{quantity:2}} de shoyu, {{quantity:3}} de amido de milho e o alho e gengibre ralados. Reserve enquanto prepara os outros ingredientes."
     },
     {
       "title": "Prepare os legumes",
@@ -143,7 +162,7 @@
     },
     {
       "title": "Prepare o molho",
-      "text": "Misture o caldo de frango ou água, 70 ml de shoyu, o tarê, o óleo de gergelim, 15 g de amido de milho e o suco de limão. Mexa até dissolver o amido e reserve."
+      "text": "Misture o caldo de frango ou água, {{quantity:15}} de shoyu, o tarê, o óleo de gergelim, {{quantity:18}} de amido de milho e o suco de limão. Mexa até dissolver o amido e reserve."
     },
     {
       "title": "Salteie a proteína",
@@ -155,7 +174,7 @@
     },
     {
       "title": "Prepare o macarrão",
-      "text": "Cozinhe o macarrão até ficar al dente e escorra bem. Aqueça a wok com o óleo vegetal e frite a massa separadamente."
+      "text": "Cozinhe {{quantity:12}} de macarrão até ficar al dente e escorra bem. Aqueça a wok com {{quantity:13}} de óleo vegetal e frite a massa separadamente."
     },
     {
       "title": "Finalize o yakisoba",
