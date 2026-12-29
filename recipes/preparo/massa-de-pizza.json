@@ -1,0 +1,134 @@
+{
+  "slug": "massa-de-pizza",
+  "title": "Massa de pizza caseira",
+  "description": "Massa de pizza caseira com fermento biológico seco, sovada à mão ou na batedeira e pré-assada antes de receber o recheio.",
+  "category": "Preparo",
+  "images": {
+    "square": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/massa-de-pizza/massa-de-pizza-square.webp",
+      "width": 1200,
+      "height": 1200
+    },
+    "standard": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/massa-de-pizza/massa-de-pizza-standard.webp",
+      "width": 1200,
+      "height": 900
+    },
+    "wide": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/massa-de-pizza/massa-de-pizza-wide.webp",
+      "width": 1536,
+      "height": 864
+    }
+  },
+  "imageAlt": "Disco de massa de pizza caseira com bordas modeladas e pequenos furos na superfície.",
+  "prepMinutes": 25,
+  "cookMinutes": 5,
+  "restMinutes": 40,
+  "servings": 4,
+  "yieldText": "4 pizzas",
+  "difficulty": "Fácil",
+  "ingredients": [
+    {
+      "id": 1,
+      "name": "farinha de trigo",
+      "quantity": 1,
+      "unit": "kg"
+    },
+    {
+      "id": 2,
+      "name": "água morna",
+      "quantity": 500,
+      "unit": "g"
+    },
+    {
+      "id": 3,
+      "name": "açúcar",
+      "quantity": 12,
+      "unit": "g"
+    },
+    {
+      "id": 4,
+      "name": "sal",
+      "quantity": 10,
+      "unit": "g"
+    },
+    {
+      "id": 5,
+      "name": "óleo",
+      "quantity": 40,
+      "unit": "ml"
+    },
+    {
+      "id": 6,
+      "name": "ovo",
+      "quantity": 1,
+      "unit": null
+    },
+    {
+      "id": 7,
+      "name": "fermento biológico seco",
+      "quantity": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Misture os ingredientes iniciais",
+      "text": "Em uma tigela, adicione {{quantity:7}} de fermento biológico seco, {{quantity:3}} de açúcar e {{quantity:6}} ovo. Misture bem."
+    },
+    {
+      "title": "Adicione o óleo",
+      "text": "Acrescente {{quantity:5}} de óleo e misture."
+    },
+    {
+      "title": "Adicione a água e o sal",
+      "text": "Adicione {{quantity:2}} de água morna e {{quantity:4}} de sal."
+    },
+    {
+      "title": "Incorpore a farinha",
+      "text": "Incorpore {{quantity:1}} de farinha de trigo gradualmente, até obter uma massa homogênea."
+    },
+    {
+      "title": "Sove a massa",
+      "text": "Transfira para uma bancada enfarinhada e sove durante 10 minutos, até obter uma massa lisa e homogênea. Alternativamente, utilize uma batedeira orbital com gancho para massas."
+    },
+    {
+      "title": "Divida e boleie",
+      "text": "Separe a massa em quatro porções iguais e boleie."
+    },
+    {
+      "title": "Deixe fermentar",
+      "text": "Cubra as porções e deixe fermentar por 40 minutos."
+    },
+    {
+      "title": "Abra a massa",
+      "text": "Abra cada porção com um rolo sobre a bancada enfarinhada."
+    },
+    {
+      "title": "Faça furos na massa",
+      "text": "Faça pequenos furos na superfície da massa com um garfo para evitar a formação de bolhas durante o pré-assamento."
+    },
+    {
+      "title": "Pré-asse a massa",
+      "text": "Transfira para uma forma de pizza e pré-asse em forno preaquecido a 180 °C, até que a massa seque levemente e solte da forma."
+    },
+    {
+      "title": "Recheie e finalize",
+      "text": "Retire do forno, adicione o recheio desejado e volte a assar até dourar."
+    }
+  ],
+  "tips": [
+    "O tempo de preparo e o tempo de pré-assamento são estimados. O tempo de assamento final depende do recheio e do forno e não está incluído.",
+    "Cada porção de massa pesa aproximadamente 405 g."
+  ],
+  "tags": [
+    "Massas",
+    "Pizza",
+    "Massa de pizza",
+    "Fermentação"
+  ],
+  "source": {
+    "name": "Receitas de Pai",
+    "url": "https://youtu.be/Y8cI68Q6VAc"
+  }
+}

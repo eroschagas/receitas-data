@@ -3,6 +3,7 @@
   "recipes": [
     "recipes/preparo/massa-fresca.json",
     "recipes/almoco-e-jantar/yakisoba.json",
-    "recipes/preparo/relish-de-pepino.json"
+    "recipes/preparo/relish-de-pepino.json",
+    "recipes/preparo/massa-de-pizza.json"
   ]
 }
