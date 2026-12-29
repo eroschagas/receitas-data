@@ -1,0 +1,199 @@
+{
+  "slug": "polenta-com-ragu-suino",
+  "title": "Polenta com ragu suíno",
+  "description": "Polenta cremosa com parmesão acompanhada de ragu suíno preparado na panela de pressão com batatas, cenouras e temperos aromáticos.",
+  "category": "Almoço e jantar",
+  "images": {
+    "square": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/polenta-com-ragu-suino/polenta-com-ragu-suino-square.webp",
+      "width": 708,
+      "height": 708
+    },
+    "standard": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/polenta-com-ragu-suino/polenta-com-ragu-suino-standard.webp",
+      "width": 708,
+      "height": 531
+    },
+    "wide": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/polenta-com-ragu-suino/polenta-com-ragu-suino-wide.webp",
+      "width": 704,
+      "height": 396
+    }
+  },
+  "imageAlt": "Polenta cremosa servida com ragu suíno desfiado, batatas e cenouras em um prato.",
+  "prepMinutes": 20,
+  "cookMinutes": 60,
+  "restMinutes": 0,
+  "servings": 4,
+  "yieldText": "4 a 6 porções",
+  "difficulty": "Fácil",
+  "ingredients": [
+    {
+      "id": 1,
+      "name": "polenta cremosa com parmesão",
+      "quantity": 1,
+      "unit": "receita",
+      "recipeSlug": "polenta"
+    },
+    {
+      "id": 2,
+      "name": "filé-mignon suíno",
+      "quantity": 1,
+      "unit": "kg",
+      "note": "ou outro corte de carne suína"
+    },
+    {
+      "id": 3,
+      "name": "batatas",
+      "quantity": 5,
+      "unit": null
+    },
+    {
+      "id": 4,
+      "name": "cenouras",
+      "quantity": 2,
+      "unit": null
+    },
+    {
+      "id": 5,
+      "name": "cebola",
+      "quantity": 1,
+      "unit": null
+    },
+    {
+      "id": 6,
+      "name": "alho",
+      "quantity": 1,
+      "unit": "cabeça"
+    },
+    {
+      "id": 7,
+      "name": "páprica",
+      "quantity": 1,
+      "unit": "colher de sobremesa"
+    },
+    {
+      "id": 8,
+      "name": "louro",
+      "quantity": 3,
+      "unit": "folhas"
+    },
+    {
+      "id": 9,
+      "name": "mix de pimentas em grãos",
+      "quantity": null,
+      "unit": null,
+      "note": "a gosto"
+    },
+    {
+      "id": 10,
+      "name": "folhas verdes de alho-poró",
+      "quantity": null,
+      "unit": null,
+      "note": "quanto baste"
+    },
+    {
+      "id": 11,
+      "name": "óleo",
+      "quantity": null,
+      "unit": null,
+      "note": "para fritar"
+    },
+    {
+      "id": 12,
+      "name": "salsinha",
+      "quantity": null,
+      "unit": null,
+      "note": "a gosto"
+    },
+    {
+      "id": 13,
+      "name": "cebolinha",
+      "quantity": null,
+      "unit": null,
+      "note": "a gosto"
+    },
+    {
+      "id": 14,
+      "name": "sal",
+      "quantity": null,
+      "unit": null,
+      "note": "a gosto"
+    },
+    {
+      "id": 15,
+      "name": "vinho",
+      "quantity": 1,
+      "unit": "dose",
+      "note": "opcional"
+    },
+    {
+      "id": 16,
+      "name": "água",
+      "quantity": null,
+      "unit": null,
+      "note": "suficiente para cobrir os ingredientes"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Corte a carne",
+      "text": "Corte {{quantity:2}} de carne suína em cubos de aproximadamente 2 cm."
+    },
+    {
+      "title": "Doure a carne",
+      "text": "Aqueça o óleo na panela de pressão e doure bem a carne."
+    },
+    {
+      "title": "Prepare os vegetais",
+      "text": "Descasque e corte as batatas, a cebola e as cenouras em cubos grandes. Acrescente à panela."
+    },
+    {
+      "title": "Adicione água",
+      "text": "Adicione água suficiente para cobrir os ingredientes, respeitando o limite de capacidade da panela."
+    },
+    {
+      "title": "Tempere",
+      "text": "Acrescente {{quantity:7}} de páprica, sal a gosto e, se desejar, {{quantity:15}} de vinho."
+    },
+    {
+      "title": "Prepare o sachê de temperos",
+      "text": "Prepare um sachê culinário com as folhas de louro, o mix de pimentas em grãos, a cabeça de alho cortada ao meio e as folhas verdes de alho-poró picadas grosseiramente. Feche o sachê e coloque-o na panela."
+    },
+    {
+      "title": "Cozinhe na pressão",
+      "text": "Tampe a panela e cozinhe por 45 minutos após pegar pressão."
+    },
+    {
+      "title": "Retire o sachê",
+      "text": "Desligue o fogo, aguarde a pressão sair completamente, abra a panela e retire o sachê de temperos."
+    },
+    {
+      "title": "Volte ao fogo",
+      "text": "Ligue novamente o fogo, mantendo a panela destampada, e acrescente a salsinha e a cebolinha picadas."
+    },
+    {
+      "title": "Desfie a carne e finalize",
+      "text": "Mexa bem com uma colher, desfazendo os pedaços de carne. Ajuste o sal e desligue o fogo quando a carne estiver desfiada e o ragu atingir a consistência desejada."
+    },
+    {
+      "title": "Prepare a polenta",
+      "text": "Prepare a polenta cremosa conforme a receita vinculada nos ingredientes."
+    },
+    {
+      "title": "Sirva",
+      "text": "Sirva a polenta quente com o ragu suíno por cima."
+    }
+  ],
+  "tips": [
+    "Prepare a polenta enquanto o ragu cozinha, para servir os dois preparos quentes.",
+    "O rendimento de 4 a 6 porções e os tempos de preparo e cozimento são estimados."
+  ],
+  "tags": [
+    "Polenta",
+    "Ragu",
+    "Carne suína",
+    "Panela de pressão",
+    "Parmesão"
+  ]
+}

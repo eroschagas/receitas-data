@@ -10,6 +10,7 @@
     "recipes/lanches/onigiri.json",
     "recipes/almoco-e-jantar/ceviche.json",
     "recipes/almoco-e-jantar/tempura.json",
-    "recipes/preparo/polenta.json"
+    "recipes/preparo/polenta.json",
+    "recipes/almoco-e-jantar/polenta-com-ragu-suino.json"
   ]
 }
