@@ -1,0 +1,112 @@
+{
+  "slug": "shari",
+  "title": "Shari (arroz japonês para sushi)",
+  "description": "Arroz japonês preparado na panela elétrica com alga kombu e temperado com su, ideal para a preparação de sushi.",
+  "category": "Preparo",
+  "images": {
+    "square": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/shari/shari-square.webp",
+      "width": 1200,
+      "height": 1200
+    },
+    "standard": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/shari/shari-standard.webp",
+      "width": 1200,
+      "height": 900
+    },
+    "wide": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/shari/shari-wide.webp",
+      "width": 1328,
+      "height": 747
+    }
+  },
+  "imageAlt": "Arroz japonês temperado em um recipiente azul com espátula para arroz.",
+  "prepMinutes": 15,
+  "cookMinutes": 40,
+  "restMinutes": 20,
+  "servings": 1,
+  "yieldText": "1 receita",
+  "difficulty": "Fácil",
+  "cuisine": "Japonesa",
+  "ingredients": [
+    {
+      "id": 1,
+      "name": "arroz japonês",
+      "quantity": 1,
+      "unit": "kg"
+    },
+    {
+      "id": 2,
+      "name": "água",
+      "quantity": 1.4,
+      "unit": "l",
+      "note": "para o cozimento; ajuste conforme a marca do arroz"
+    },
+    {
+      "id": 3,
+      "name": "su (tempero japonês)",
+      "quantity": 200,
+      "unit": "ml",
+      "recipeSlug": "su"
+    },
+    {
+      "id": 4,
+      "name": "alga kombu",
+      "quantity": 1,
+      "unit": "tira"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Lave o arroz",
+      "text": "Lave {{quantity:1}} de arroz japonês com bastante água e descarte a água."
+    },
+    {
+      "title": "Esfolie os grãos",
+      "text": "Adicione água novamente até quase cobrir o arroz. Mexa rapidamente com os dedos, promovendo uma leve fricção entre os grãos para remover o excesso de amido."
+    },
+    {
+      "title": "Enxágue e escorra",
+      "text": "Descarte a água, enxágue abundantemente em água corrente e escorra bem."
+    },
+    {
+      "title": "Prepare a panela elétrica",
+      "text": "Coloque o arroz na panela elétrica de arroz, adicione {{quantity:2}} de água e {{quantity:4}} de alga kombu."
+    },
+    {
+      "title": "Cozinhe o arroz",
+      "text": "Ligue a panela e aguarde até que o ciclo de cozimento termine."
+    },
+    {
+      "title": "Mantenha aquecido",
+      "text": "Deixe a panela no modo de manter aquecido por 10 minutos."
+    },
+    {
+      "title": "Deixe descansar",
+      "text": "Desligue a panela e aguarde mais 10 minutos, mantendo-a fechada."
+    },
+    {
+      "title": "Tempere o arroz",
+      "text": "Retire a alga kombu e distribua {{quantity:3}} de su uniformemente sobre o arroz, ainda na panela."
+    },
+    {
+      "title": "Misture delicadamente",
+      "text": "Transfira o arroz para um recipiente grande e misture delicadamente, utilizando movimentos de corte com a espátula para distribuir o tempero sem esmagar os grãos."
+    },
+    {
+      "title": "Resfrie o arroz",
+      "text": "Enquanto mistura, utilize um leque ou soprador para ajudar a reduzir a temperatura do arroz."
+    }
+  ],
+  "tips": [
+    "Ajuste a quantidade de água conforme a marca do arroz e a textura desejada.",
+    "Evite esmagar os grãos durante a lavagem e a mistura do tempero.",
+    "Os tempos de preparo e cozimento são estimados; o ciclo da panela elétrica pode variar."
+  ],
+  "tags": [
+    "Arroz japonês",
+    "Shari",
+    "Sushi",
+    "Kombu"
+  ]
+}
