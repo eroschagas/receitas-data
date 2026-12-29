@@ -7,6 +7,7 @@
     "recipes/preparo/massa-de-pizza.json",
     "recipes/preparo/su.json",
     "recipes/preparo/shari.json",
-    "recipes/lanches/onigiri.json"
+    "recipes/lanches/onigiri.json",
+    "recipes/almoco-e-jantar/ceviche.json"
   ]
 }

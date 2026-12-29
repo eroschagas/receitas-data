@@ -1,0 +1,124 @@
+{
+  "slug": "ceviche",
+  "title": "Ceviche de tilápia",
+  "description": "Ceviche de tilápia em cubos, com cebola roxa, limão-tahiti e azeite de oliva, com pimentas-cambuci e tomates opcionais.",
+  "category": "Almoço e jantar",
+  "images": {
+    "square": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/ceviche/ceviche-square.webp",
+      "width": 1200,
+      "height": 1200
+    },
+    "standard": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/ceviche/ceviche-standard.webp",
+      "width": 1200,
+      "height": 900
+    },
+    "wide": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/ceviche/ceviche-wide.webp",
+      "width": 1488,
+      "height": 837
+    }
+  },
+  "imageAlt": "Ceviche de tilápia em cubos com cebola roxa fatiada, pimentas-cambuci e tomates.",
+  "prepMinutes": 20,
+  "cookMinutes": 0,
+  "restMinutes": 0,
+  "servings": 4,
+  "yieldText": "4 porções (aproximadamente)",
+  "difficulty": "Fácil",
+  "ingredients": [
+    {
+      "id": 1,
+      "name": "filé de tilápia",
+      "quantity": 400,
+      "unit": "g",
+      "note": "fresco, próprio para consumo cru"
+    },
+    {
+      "id": 2,
+      "name": "limões-tahiti",
+      "quantity": 2,
+      "unit": null
+    },
+    {
+      "id": 3,
+      "name": "cebola roxa",
+      "quantity": 1,
+      "unit": null
+    },
+    {
+      "id": 4,
+      "name": "pimentas-cambuci",
+      "quantity": 6,
+      "unit": null,
+      "note": "opcional"
+    },
+    {
+      "id": 5,
+      "name": "tomates",
+      "quantity": 2,
+      "unit": null,
+      "note": "opcional"
+    },
+    {
+      "id": 6,
+      "name": "sal",
+      "quantity": null,
+      "unit": null,
+      "note": "a gosto"
+    },
+    {
+      "id": 7,
+      "name": "pimenta-do-reino",
+      "quantity": null,
+      "unit": null,
+      "note": "a gosto"
+    },
+    {
+      "id": 8,
+      "name": "azeite de oliva",
+      "quantity": null,
+      "unit": null,
+      "note": "a gosto"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Corte a tilápia",
+      "text": "Corte {{quantity:1}} de filé de tilápia em cubos de 1 a 2 cm."
+    },
+    {
+      "title": "Fatie a cebola e as pimentas",
+      "text": "Fatie a cebola roxa e, se utilizar, as pimentas-cambuci em fatias bem finas."
+    },
+    {
+      "title": "Corte os tomates",
+      "text": "Se utilizar os tomates, corte-os em cubos pequenos."
+    },
+    {
+      "title": "Misture os ingredientes",
+      "text": "Em um recipiente, coloque a tilápia, a cebola roxa e, se utilizados, as pimentas-cambuci e os tomates. Misture delicadamente."
+    },
+    {
+      "title": "Tempere",
+      "text": "Tempere com o suco dos limões, sal, pimenta-do-reino e azeite de oliva a gosto."
+    },
+    {
+      "title": "Sirva",
+      "text": "Misture bem e sirva gelado."
+    }
+  ],
+  "tips": [
+    "Mantenha o peixe refrigerado durante todo o preparo.",
+    "Utilize tilápia de procedência confiável, própria para consumo cru e submetida ao controle adequado de parasitas. A acidez do limão não substitui o cozimento nem elimina todos os microrganismos.",
+    "O tempo de preparo e o rendimento são estimados."
+  ],
+  "tags": [
+    "Ceviche",
+    "Tilápia",
+    "Peixe",
+    "Limão",
+    "Cebola roxa"
+  ]
+}
