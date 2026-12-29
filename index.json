@@ -9,6 +9,7 @@
     "recipes/preparo/shari.json",
     "recipes/lanches/onigiri.json",
     "recipes/almoco-e-jantar/ceviche.json",
-    "recipes/almoco-e-jantar/tempura.json"
+    "recipes/almoco-e-jantar/tempura.json",
+    "recipes/preparo/polenta.json"
   ]
 }

@@ -1,0 +1,115 @@
+{
+  "slug": "polenta",
+  "title": "Polenta cremosa com parmesão",
+  "description": "Polenta cremosa preparada com fubá mimoso, água e leite integral, finalizada com manteiga e queijo parmesão ralado.",
+  "category": "Preparo",
+  "images": {
+    "square": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/polenta/polenta-square.webp",
+      "width": 1200,
+      "height": 1200
+    },
+    "standard": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/polenta/polenta-standard.webp",
+      "width": 1200,
+      "height": 900
+    },
+    "wide": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/polenta/polenta-wide.webp",
+      "width": 1536,
+      "height": 864
+    }
+  },
+  "imageAlt": "Polenta cremosa dourada em uma panela com uma concha.",
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "restMinutes": 0,
+  "servings": 4,
+  "yieldText": "4 porções",
+  "difficulty": "Fácil",
+  "ingredients": [
+    {
+      "id": 1,
+      "name": "fubá mimoso",
+      "quantity": 150,
+      "unit": "g"
+    },
+    {
+      "id": 2,
+      "name": "água",
+      "quantity": 750,
+      "unit": "ml"
+    },
+    {
+      "id": 3,
+      "name": "leite integral",
+      "quantity": 250,
+      "unit": "ml"
+    },
+    {
+      "id": 4,
+      "name": "manteiga",
+      "quantity": 15,
+      "unit": "g"
+    },
+    {
+      "id": 5,
+      "name": "queijo parmesão ralado",
+      "quantity": 50,
+      "unit": "g"
+    },
+    {
+      "id": 6,
+      "name": "sal",
+      "quantity": null,
+      "unit": null,
+      "note": "a gosto"
+    },
+    {
+      "id": 7,
+      "name": "pimenta-do-reino",
+      "quantity": null,
+      "unit": null,
+      "note": "a gosto"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Dissolva o fubá",
+      "text": "Dissolva {{quantity:1}} de fubá em {{quantity:3}} de leite frio, misturando bem para evitar grumos."
+    },
+    {
+      "title": "Aqueça a água",
+      "text": "Em uma panela, aqueça {{quantity:2}} de água com sal a gosto."
+    },
+    {
+      "title": "Incorpore o fubá",
+      "text": "Adicione gradualmente a mistura de fubá e leite, mexendo constantemente."
+    },
+    {
+      "title": "Cozinhe a polenta",
+      "text": "Cozinhe em fogo baixo por 20 a 30 minutos, mexendo frequentemente, até obter uma consistência cremosa."
+    },
+    {
+      "title": "Adicione a manteiga e o parmesão",
+      "text": "Acrescente {{quantity:4}} de manteiga e {{quantity:5}} de queijo parmesão ralado."
+    },
+    {
+      "title": "Misture bem",
+      "text": "Misture bem até incorporar completamente."
+    },
+    {
+      "title": "Ajuste os temperos",
+      "text": "Ajuste o sal e a pimenta-do-reino e sirva quente."
+    }
+  ],
+  "tips": [
+    "Os tempos de preparo e cozimento são estimados. A conversão da colher de sopa de manteiga para 15 g é aproximada."
+  ],
+  "tags": [
+    "Polenta",
+    "Fubá",
+    "Parmesão",
+    "Acompanhamento"
+  ]
+}
