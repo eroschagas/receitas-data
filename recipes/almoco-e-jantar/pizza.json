@@ -1,0 +1,214 @@
+{
+  "slug": "pizza",
+  "title": "Pizza",
+  "description": "Pizza caseira com base de massa pré-assada, tomate e muçarela, com quatro opções de cobertura: calabresa acebolada, milho com bacon, abacaxi com gorgonzola ou havaiana.",
+  "category": "Almoço e jantar",
+  "images": {
+    "square": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/pizza/pizza-square.webp",
+      "width": 1200,
+      "height": 1200
+    },
+    "standard": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/pizza/pizza-standard.webp",
+      "width": 1200,
+      "height": 900
+    },
+    "wide": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/pizza/pizza-wide.webp",
+      "width": 1344,
+      "height": 756
+    }
+  },
+  "imageAlt": "Pizza caseira de dois sabores, com calabresa de um lado e milho com bacon do outro.",
+  "prepMinutes": 20,
+  "cookMinutes": 20,
+  "restMinutes": 0,
+  "servings": 1,
+  "yieldText": "1 pizza",
+  "difficulty": "Fácil",
+  "ingredients": [
+    {
+      "id": 1,
+      "name": "massa de pizza",
+      "quantity": 1,
+      "unit": "disco",
+      "note": "pré-assado",
+      "recipeSlug": "massa-de-pizza"
+    },
+    {
+      "id": 2,
+      "name": "massa de tomate",
+      "quantity": 130,
+      "unit": "g"
+    },
+    {
+      "id": 3,
+      "name": "muçarela",
+      "quantity": 7,
+      "unit": "fatias",
+      "note": "ou quantidade equivalente de muçarela ralada"
+    },
+    {
+      "id": 4,
+      "name": "orégano",
+      "quantity": null,
+      "unit": null,
+      "note": "a gosto"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Espalhe o tomate",
+      "text": "Espalhe {{quantity:2}} de massa de tomate uniformemente sobre a massa de pizza pré-assada."
+    },
+    {
+      "title": "Cubra com muçarela",
+      "text": "Cubra com {{quantity:3}} de muçarela ou quantidade equivalente de muçarela ralada."
+    },
+    {
+      "title": "Adicione o orégano",
+      "text": "Polvilhe orégano a gosto sobre a muçarela."
+    },
+    {
+      "title": "Asse a pizza",
+      "text": "Após rechear, leve a pizza ao forno preaquecido em temperatura média-alta, aproximadamente 220 °C, até que a parte inferior da massa esteja dourada e o queijo completamente derretido."
+    },
+    {
+      "title": "Sirva",
+      "text": "Retire do forno, corte e sirva."
+    }
+  ],
+  "flavorStepIndex": 3,
+  "flavors": [
+    {
+      "id": "calabresa-acebolada",
+      "name": "Calabresa acebolada",
+      "ingredients": [
+        {
+          "id": 5,
+          "name": "linguiças calabresas",
+          "quantity": 2,
+          "unit": null
+        },
+        {
+          "id": 6,
+          "name": "cebola",
+          "quantity": 0.5,
+          "unit": null
+        }
+      ],
+      "steps": [
+        {
+          "title": "Adicione a calabresa",
+          "text": "Corte {{quantity:5}} linguiças calabresas em rodelas e distribua sobre a pizza."
+        },
+        {
+          "title": "Adicione a cebola",
+          "text": "Corte {{quantity:6}} cebola em tiras finas e espalhe sobre a calabresa."
+        }
+      ]
+    },
+    {
+      "id": "milho-com-bacon",
+      "name": "Milho com bacon",
+      "ingredients": [
+        {
+          "id": 7,
+          "name": "milho em conserva",
+          "quantity": 340,
+          "unit": "g"
+        },
+        {
+          "id": 8,
+          "name": "bacon",
+          "quantity": 180,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Frite o bacon",
+          "text": "Corte {{quantity:8}} de bacon em cubos pequenos e frite em uma frigideira, em fogo baixo, até dourar levemente. Retire da frigideira e reserve."
+        },
+        {
+          "title": "Adicione o milho",
+          "text": "Escorra {{quantity:7}} de milho e distribua uniformemente sobre a pizza."
+        },
+        {
+          "title": "Espalhe o bacon",
+          "text": "Espalhe o bacon reservado por cima do milho."
+        }
+      ]
+    },
+    {
+      "id": "abacaxi-com-gorgonzola",
+      "name": "Abacaxi com gorgonzola",
+      "ingredients": [
+        {
+          "id": 9,
+          "name": "abacaxi em conserva",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "id": 10,
+          "name": "queijo gorgonzola",
+          "quantity": 400,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Adicione o gorgonzola",
+          "text": "Corte {{quantity:10}} de gorgonzola em cubos pequenos e distribua sobre a pizza."
+        },
+        {
+          "title": "Adicione o abacaxi",
+          "text": "Escorra {{quantity:9}} de abacaxi e corte em cubos de 1 a 2 cm. Espalhe sobre o gorgonzola."
+        }
+      ]
+    },
+    {
+      "id": "havaiana",
+      "name": "Havaiana",
+      "ingredients": [
+        {
+          "id": 11,
+          "name": "abacaxi em conserva",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "id": 12,
+          "name": "presunto",
+          "quantity": 200,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Adicione o presunto",
+          "text": "Corte {{quantity:12}} de presunto em cubos pequenos e distribua sobre a pizza."
+        },
+        {
+          "title": "Adicione o abacaxi",
+          "text": "Escorra {{quantity:11}} de abacaxi e corte em cubos de 1 a 2 cm. Espalhe sobre o presunto."
+        }
+      ]
+    }
+  ],
+  "tips": [
+    "As quantidades da base e de cada sabor correspondem a uma pizza inteira. Para uma pizza de dois sabores, utilize metade da quantidade de cada cobertura.",
+    "Os tempos são estimados e consideram a massa já pré-assada; o tempo de forno varia conforme o equipamento."
+  ],
+  "tags": [
+    "Pizza",
+    "Calabresa",
+    "Milho",
+    "Bacon",
+    "Gorgonzola",
+    "Abacaxi",
+    "Havaiana"
+  ]
+}
