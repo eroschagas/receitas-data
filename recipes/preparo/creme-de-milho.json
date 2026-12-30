@@ -5,22 +5,22 @@
   "category": "Preparo",
   "images": {
     "square": {
-      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/creme-de-milho/creme-de-milho-square.webp",
-      "width": 1200,
-      "height": 1200
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/creme-de-milho/creme-de-milho-v2-square.webp",
+      "width": 708,
+      "height": 708
     },
     "standard": {
-      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/creme-de-milho/creme-de-milho-standard.webp",
-      "width": 1200,
-      "height": 900
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/creme-de-milho/creme-de-milho-v2-standard.webp",
+      "width": 708,
+      "height": 531
     },
     "wide": {
-      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/creme-de-milho/creme-de-milho-wide.webp",
-      "width": 1392,
-      "height": 783
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/creme-de-milho/creme-de-milho-v2-wide.webp",
+      "width": 704,
+      "height": 396
     }
   },
-  "imageAlt": "Creme de milho amarelo em uma panela com uma concha.",
+  "imageAlt": "Creme de milho amarelo em uma panela sobre uma mesa de madeira.",
   "prepMinutes": 10,
   "cookMinutes": 10,
   "restMinutes": 0,
@@ -37,8 +37,8 @@
     {
       "id": 2,
       "name": "leite",
-      "quantity": 1,
-      "unit": "xícara de chá"
+      "quantity": 240,
+      "unit": "ml"
     },
     {
       "id": 3,
