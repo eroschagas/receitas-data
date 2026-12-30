@@ -145,7 +145,7 @@
             "type": "integer",
             "exclusiveMinimum": 0,
             "maximum": 9007199254740991,
-            "description": "ID obrigatório, único dentro desta receita. Use 1, 2, 3... na ordem da lista, sem lacunas. Etapas referenciam este ID, nunca a posição ou o nome."
+            "description": "ID obrigatório, único dentro da receita inteira, incluindo base e todos os sabores. Use 1, 2, 3... primeiro na base, depois em cada sabor na ordem de flavors, sem lacunas. Etapas referenciam o ID, nunca a posição ou o nome."
           },
           "name": {
             "type": "string",
@@ -187,7 +187,7 @@
         },
         "required": ["id", "name", "quantity", "unit"]
       },
-      "description": "Objetos com IDs 1..N obrigatórios e únicos dentro da receita, na ordem da lista. Não usar strings."
+      "description": "Ingredientes da base compartilhada, com IDs 1..N. Continue a sequência em flavors, na ordem dos sabores, sem repetir IDs em toda a receita. Não usar strings."
     },
     "steps": {
       "minItems": 1,
@@ -205,8 +205,113 @@
           }
         },
         "required": ["title", "text"],
-        "description": "Toda quantidade de ingrediente deve usar {{quantity:ID}}: inclui número e unidade automaticamente. Escreva 'Adicione {{quantity:2}} de shoyu', nunca '10 ml de shoyu'. O ID deve existir na própria receita e ter quantity numérica. Ingredientes quantity null ficam descritos sem token. Tempos, temperaturas e dimensões continuam literais. Não duplicar a unidade após o token."
+        "description": "Quantidades de ingredientes usam {{quantity:ID}}, que inclui número e unidade. O ingrediente deve existir na base ou no próprio sabor e ter quantity numérica. Ingredientes null são descritos sem token. Tempos, temperaturas e divisões operacionais continuam literais. Não repetir a unidade após o token."
       }
+    },
+    "flavors": {
+      "minItems": 1,
+      "maxItems": 20,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 2
+          },
+          "ingredients": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "integer",
+                  "exclusiveMinimum": 0,
+                  "maximum": 9007199254740991,
+                  "description": "ID obrigatório, único dentro da receita inteira, incluindo base e todos os sabores. Use 1, 2, 3... primeiro na base, depois em cada sabor na ordem de flavors, sem lacunas. Etapas referenciam o ID, nunca a posição ou o nome."
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 2
+                },
+                "quantity": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ],
+                  "description": "Quantidade numérica original; null para a gosto, quanto baste ou até cobrir. Não estimar."
+                },
+                "unit": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ],
+                  "description": "Unidade, como g, kg ou ml; null para itens contados pelo nome, como ovos."
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "recipeSlug": {
+                  "description": "Slug de outra receita já cadastrada, quando o ingrediente for um preparo dela.",
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                }
+              },
+              "required": ["id", "name", "quantity", "unit"]
+            }
+          },
+          "steps": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "minLength": 2
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 10
+                }
+              },
+              "required": ["title", "text"],
+              "description": "Quantidades de ingredientes usam {{quantity:ID}}, que inclui número e unidade. O ingrediente deve existir na base ou no próprio sabor e ter quantity numérica. Ingredientes null são descritos sem token. Tempos, temperaturas e divisões operacionais continuam literais. Não repetir a unidade após o token."
+            }
+          },
+          "tips": {
+            "default": [],
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": ["id", "name", "ingredients", "steps"]
+      },
+      "description": "Sabores opcionais, com IDs textuais únicos. O primeiro é sempre selecionado inicialmente. Cada sabor contém somente seus ingredientes, etapas e dicas; não duplicar a base. IDs dos ingredientes continuam a sequência global da receita, incluindo os sabores anteriores."
+    },
+    "flavorStepIndex": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991,
+      "description": "Obrigatório quando há flavors. Posição de inserção das etapas do sabor na lista base: 0 antes da primeira, 1 após a primeira; no máximo steps.length. A base não pode citar ingredientes específicos de sabores."
     },
     "tips": {
       "default": [],
@@ -297,5 +402,20 @@
       "required": ["image"]
     }
   ],
-  "$comment": "O Zod do site também valida regras entre campos: ingredients[].id precisa ser exatamente 1..N na ordem da lista; todo {{quantity:ID}} em steps[].title ou steps[].text deve apontar para um ingrediente da mesma receita com quantity não null. O token já inclui número e unidade. Não escrever quantidades fixas de ingredientes nas etapas. Tempos, temperaturas e dimensões continuam literais. Essas referências entre campos não são expressáveis integralmente em JSON Schema padrão; confira INGREDIENT_GUIDE.md e execute a validação Zod antes de publicar."
+  "allOf": [
+    {
+      "if": {
+        "required": ["flavors"]
+      },
+      "then": {
+        "required": ["flavorStepIndex"]
+      },
+      "else": {
+        "not": {
+          "required": ["flavorStepIndex"]
+        }
+      }
+    }
+  ],
+  "$comment": "O Zod também valida: IDs dos ingredientes são 1..N globalmente, primeiro ingredients da base, depois ingredients de cada sabor na ordem de flavors, sem duplicação. IDs textuais de flavors são únicos. A base só referencia seus ingredientes; cada sabor pode referenciar a base e os próprios ingredientes, nunca outro sabor. {{quantity:ID}} exige quantity numérica e já inclui número e unidade. flavorStepIndex indica a inserção dos passos do sabor entre 0 e steps.length. O primeiro sabor é o padrão. Não escrever quantidades fixas nas etapas; tempos, temperaturas e divisões operacionais continuam literais. Essas regras entre campos não são todas expressáveis em JSON Schema: leia INGREDIENT_GUIDE.md e FLAVOR_GUIDE.md e valide com o Zod do site antes de publicar."
 }

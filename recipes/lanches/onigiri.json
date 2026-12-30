@@ -1,7 +1,7 @@
 {
   "slug": "onigiri",
-  "title": "Onigiri de atum com maionese",
-  "description": "Bolinhos triangulares de arroz japonês temperado, recheados com atum e maionese e envolvidos na base por alga nori.",
+  "title": "Onigiri",
+  "description": "Bolinhos triangulares de arroz japonês com alga nori e recheio de atum com maionese ou kani com maionese e sriracha. Escolha o sabor e siga o preparo.",
   "category": "Lanches",
   "images": {
     "square": {
@@ -44,18 +44,6 @@
     },
     {
       "id": 3,
-      "name": "atum em óleo",
-      "quantity": 1,
-      "unit": "lata"
-    },
-    {
-      "id": 4,
-      "name": "maionese",
-      "quantity": 20,
-      "unit": "g"
-    },
-    {
-      "id": 5,
       "name": "furikake",
       "quantity": 10,
       "unit": "g",
@@ -68,24 +56,16 @@
       "text": "Corte cada folha de nori ao meio e divida cada metade em três tiras iguais. Corte todas as tiras ao meio, obtendo 12 retângulos por folha. Reserve."
     },
     {
-      "title": "Escorra o atum",
-      "text": "Escorra o óleo de {{quantity:3}} de atum e reserve-o para untar a forma de onigiri."
-    },
-    {
-      "title": "Prepare o recheio",
-      "text": "Misture o atum com {{quantity:4}} de maionese até obter um recheio homogêneo. Reserve."
-    },
-    {
       "title": "Tempere o arroz",
-      "text": "Caso utilize furikake, adicione {{quantity:5}} de furikake a {{quantity:1}} de shari e misture bem."
+      "text": "Caso utilize furikake, adicione {{quantity:3}} de furikake a {{quantity:1}} de shari e misture bem."
     },
     {
       "title": "Prepare a modelagem",
-      "text": "Se utilizar uma forma de onigiri, unte-a levemente com o óleo reservado do atum. Caso contrário, umedeça as mãos com água para evitar que o arroz grude durante a modelagem."
+      "text": "Umedeça levemente a forma de onigiri ou as mãos com água para evitar que o arroz grude durante a modelagem."
     },
     {
       "title": "Recheie o onigiri",
-      "text": "Para cada onigiri, utilize metade de uma porção de shari como base, coloque o recheio de atum no centro e cubra com a outra metade da porção."
+      "text": "Para cada onigiri, utilize metade de uma porção de shari como base, coloque o recheio do sabor escolhido no centro e cubra com a outra metade da porção."
     },
     {
       "title": "Modele o onigiri",
@@ -110,6 +90,77 @@
     "Arroz japonês",
     "Atum",
     "Nori",
-    "Furikake"
-  ]
+    "Furikake",
+    "Kani",
+    "Sriracha"
+  ],
+  "flavorStepIndex": 1,
+  "flavors": [
+    {
+      "id": "atum",
+      "name": "Atum",
+      "ingredients": [
+        {
+          "id": 4,
+          "name": "atum em óleo",
+          "quantity": 1,
+          "unit": "lata"
+        },
+        {
+          "id": 5,
+          "name": "maionese",
+          "quantity": 20,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Escorra o atum",
+          "text": "Escorra o óleo de {{quantity:4}} de atum. Se utilizar uma forma de onigiri, você pode reservar esse óleo para untá-la levemente."
+        },
+        {
+          "title": "Prepare o recheio",
+          "text": "Misture o atum com {{quantity:5}} de maionese até obter um recheio homogêneo. Reserve."
+        }
+      ],
+      "tips": []
+    },
+    {
+      "id": "kani",
+      "name": "Kani",
+      "ingredients": [
+        {
+          "id": 6,
+          "name": "kanis",
+          "quantity": 5,
+          "unit": null
+        },
+        {
+          "id": 7,
+          "name": "maionese",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "id": 8,
+          "name": "sriracha",
+          "quantity": null,
+          "unit": null,
+          "note": "a gosto"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare o kani",
+          "text": "Desfie {{quantity:6}} kanis e corte os fios em quatro partes."
+        },
+        {
+          "title": "Misture o recheio",
+          "text": "Misture o kani com {{quantity:7}} de maionese e sriracha a gosto até incorporar. Reserve."
+        }
+      ],
+      "tips": []
+    }
+  ],
+  "dateModified": "2026-12-30"
 }

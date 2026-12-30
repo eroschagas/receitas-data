@@ -1,6 +1,6 @@
-# Dados do À Mesa
+# Dados do Eros Receitaria
 
-Receitas em JSON para o site Next.js À Mesa. Os dados são lidos exclusivamente deste repositório durante a renderização no servidor.
+Receitas em JSON para o site Next.js Eros Receitaria. Os dados são lidos exclusivamente deste repositório durante a renderização no servidor.
 
 ## Estrutura
 
@@ -14,7 +14,7 @@ images/<slug>/<slug>-standard.webp
 images/<slug>/<slug>-wide.webp
 ```
 
-O catálogo contém somente as receitas cadastradas pelo usuário: massa fresca, yakisoba e relish de pepino. As receitas de demonstração foram removidas. Autoria, datas, avaliações, nutrientes e fotos correspondentes ao prato nunca devem ser inventados.
+O catálogo contém as receitas cadastradas pelo usuário. As receitas de demonstração foram removidas. Autoria, datas, avaliações, nutrientes e fotos correspondentes ao prato nunca devem ser inventados.
 
 ## Cadastrar uma receita com foto
 
@@ -40,3 +40,7 @@ O site usa `https://raw.githubusercontent.com/eroschagas/receitas-data/main/inde
 Mudanças nas receitas deste repositório não exigem deploy do site. O cache do GitHub Raw pode levar alguns minutos para refletir alterações. O site faz uma leitura do índice e uma por receita, sem fallback local.
 
 O GPT precisa de ferramentas de acesso aos arquivos e de escrita no GitHub para converter e publicar fotos. Anexar uma foto não a torna automaticamente pública. Antes de qualquer commit, solicite autorização explícita para aquele commit específico.
+
+## Sabores
+
+Leia [FLAVOR_GUIDE.md](FLAVOR_GUIDE.md) para reaproveitar uma base e variar somente recheio, cobertura ou molho. A receita `recipes/lanches/onigiri.json` usa Atum como primeiro sabor e Kani como alternativa. Ingredientes e etapas comuns não são duplicados. Receitas sem sabores continuam válidas.

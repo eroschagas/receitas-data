@@ -1,5 +1,7 @@
 # Ingredientes e quantidades proporcionais
 
+Para receitas com sabores, leia [FLAVOR_GUIDE.md](FLAVOR_GUIDE.md). A sequência dos IDs abrange a base e todos os sabores: primeiro `ingredients` da raiz, depois `flavors[].ingredients` na ordem dos sabores. Não reinicie a numeração dentro do sabor. A base só referencia a base; cada sabor referencia a base ou seus próprios ingredientes.
+
 Novas receitas devem cadastrar `ingredients` como objetos com `id` obrigatório. Os IDs são locais a cada receita: use 1, 2, 3... na ordem da lista, sem repetir nem pular números. Duas receitas diferentes podem começar no ID 1. O schema de publicação recusa ingredientes sem ID, IDs repetidos, fora de ordem ou com lacunas.
 
 ```json

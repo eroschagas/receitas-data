@@ -1,6 +1,10 @@
-# Cadastro de receitas e fotos para o À Mesa
+# Cadastro de receitas e fotos para o Eros Receitaria
 
 O site consome somente `eroschagas/receitas-data`. O GPT organiza a receita; o JSON guarda o conteúdo e aponta para fotos públicas. Nenhuma receita é carregada de um arquivo local do site.
+
+## Receitas com sabores
+
+Quando a mesma base tiver recheios, coberturas ou molhos diferentes, leia [FLAVOR_GUIDE.md](FLAVOR_GUIDE.md). Mantenha ingredientes e etapas comuns na raiz e use `flavors` para o que muda. O primeiro sabor é o padrão; `flavorStepIndex` define a inserção das etapas específicas. Numere ingredientes globalmente entre base e todos os sabores. O exemplo completo é `recipes/lanches/onigiri.json`.
 
 ## Ingredientes com IDs e quantidades nas etapas
 
