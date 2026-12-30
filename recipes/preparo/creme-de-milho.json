@@ -67,8 +67,8 @@
     {
       "id": 7,
       "name": "azeite de oliva",
-      "quantity": 1,
-      "unit": "fio"
+      "quantity": null,
+      "unit": null
     }
   ],
   "steps": [
@@ -82,7 +82,7 @@
     },
     {
       "title": "Refogue a cebola",
-      "text": "Em uma panela, aqueça {{quantity:4}} de manteiga com {{quantity:7}} de azeite de oliva, em fogo médio, e refogue {{quantity:5}} cebola pequena picada até dourar levemente."
+      "text": "Em uma panela, aqueça {{quantity:4}} de manteiga com um pouco de azeite de oliva, em fogo médio, e refogue {{quantity:5}} cebola pequena picada até dourar levemente."
     },
     {
       "title": "Cozinhe o creme",
