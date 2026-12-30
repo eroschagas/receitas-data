@@ -49,8 +49,8 @@
     {
       "id": 4,
       "name": "manteiga",
-      "quantity": 1,
-      "unit": "colher de sopa"
+      "quantity": 15,
+      "unit": "g"
     },
     {
       "id": 5,
