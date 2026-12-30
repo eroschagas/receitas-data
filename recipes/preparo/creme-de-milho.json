@@ -1,0 +1,114 @@
+{
+  "slug": "creme-de-milho",
+  "title": "Creme de milho",
+  "description": "Creme de milho-verde com leite, amido de milho, cebola refogada na manteiga e azeite, com opção de finalizar com grãos inteiros ou deixar o creme mais liso.",
+  "category": "Preparo",
+  "images": {
+    "square": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/creme-de-milho/creme-de-milho-square.webp",
+      "width": 1200,
+      "height": 1200
+    },
+    "standard": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/creme-de-milho/creme-de-milho-standard.webp",
+      "width": 1200,
+      "height": 900
+    },
+    "wide": {
+      "url": "https://raw.githubusercontent.com/eroschagas/receitas-data/main/images/creme-de-milho/creme-de-milho-wide.webp",
+      "width": 1392,
+      "height": 783
+    }
+  },
+  "imageAlt": "Creme de milho amarelo em uma panela com uma concha.",
+  "prepMinutes": 10,
+  "cookMinutes": 10,
+  "restMinutes": 0,
+  "servings": 5,
+  "yieldText": "5 porções",
+  "difficulty": "Fácil",
+  "ingredients": [
+    {
+      "id": 1,
+      "name": "milho-verde escorrido",
+      "quantity": 1,
+      "unit": "lata"
+    },
+    {
+      "id": 2,
+      "name": "leite",
+      "quantity": 1,
+      "unit": "xícara de chá"
+    },
+    {
+      "id": 3,
+      "name": "amido de milho",
+      "quantity": 1,
+      "unit": "colher de sopa"
+    },
+    {
+      "id": 4,
+      "name": "manteiga",
+      "quantity": 2,
+      "unit": "colheres de sopa"
+    },
+    {
+      "id": 5,
+      "name": "cebola pequena picada",
+      "quantity": 0.5,
+      "unit": null
+    },
+    {
+      "id": 6,
+      "name": "sal",
+      "quantity": 0.5,
+      "unit": "colher de chá"
+    },
+    {
+      "id": 7,
+      "name": "azeite de oliva",
+      "quantity": 1,
+      "unit": "fio"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Reserve parte do milho (opcional)",
+      "text": "Opcionalmente, reserve uma pequena parte do milho para adicionar ao final do preparo."
+    },
+    {
+      "title": "Bata os ingredientes",
+      "text": "Bata o milho restante, {{quantity:2}} de leite, {{quantity:3}} de amido de milho e {{quantity:6}} de sal no liquidificador ou com um mixer de mão, até obter uma mistura homogênea. Reserve."
+    },
+    {
+      "title": "Refogue a cebola",
+      "text": "Em uma panela, aqueça {{quantity:4}} de manteiga com {{quantity:7}} de azeite de oliva, em fogo médio, e refogue {{quantity:5}} cebola pequena picada até dourar levemente."
+    },
+    {
+      "title": "Cozinhe o creme",
+      "text": "Acrescente a mistura batida e cozinhe por 5 minutos, mexendo sempre."
+    },
+    {
+      "title": "Deixe o creme mais liso (opcional)",
+      "text": "Para obter um creme mais homogêneo e sem pedaços de cebola, retire a panela do fogo e utilize um mixer diretamente na panela até atingir a consistência desejada."
+    },
+    {
+      "title": "Adicione o milho reservado",
+      "text": "Caso tenha reservado parte do milho, acrescente-o ao creme e misture bem."
+    },
+    {
+      "title": "Sirva",
+      "text": "Sirva o creme de milho quente."
+    }
+  ],
+  "tips": [
+    "Na quantidade original da receita, reserve duas colheres de sopa de milho, caso queira manter alguns grãos inteiros no creme.",
+    "Os tempos de preparo e cozimento são estimados."
+  ],
+  "tags": [
+    "Creme de milho",
+    "Milho",
+    "Acompanhamento",
+    "Creme"
+  ]
+}
